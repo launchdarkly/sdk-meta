@@ -20,9 +20,12 @@ validation:
 
 ```typescript
 import { init } from '@launchdarkly/vercel-server-sdk';
-import { createClient } from '@vercel/edge-config';
+import { createClient } from '@vercel/global-config';
 
-const ldClient = init('example-client-side-id', createClient(process.env.EDGE_CONFIG));
+const ldClient = init(
+  'example-client-side-id',
+  createClient(process.env.GLOBAL_CONFIG ?? process.env.EDGE_CONFIG),
+);
 
 {{ body }}
 ```

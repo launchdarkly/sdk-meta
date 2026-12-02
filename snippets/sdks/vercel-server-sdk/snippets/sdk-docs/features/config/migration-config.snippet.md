@@ -53,7 +53,7 @@ const options: LDMigrationOptions = {
   errorTracking: true, // defaults to true
 }
 
-const client = init('example-client-side-id', edgeConfigClient, { sendEvents: true });
+const client = init('example-client-side-id', globalConfigClient, { sendEvents: true });
 const migration = createMigration(client, options);
 
 ```

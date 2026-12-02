@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-yarn add @launchdarkly/vercel-server-sdk
+yarn add @launchdarkly/vercel-server-sdk @vercel/global-config
 ```

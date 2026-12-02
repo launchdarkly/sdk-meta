@@ -6,7 +6,7 @@ lang: typescript
 file: snippet.ts
 description: |
   Type-checks a Vercel edge SDK import fragment against the real
-  `@launchdarkly/vercel-server-sdk` and `@vercel/edge-config` packages
+  `@launchdarkly/vercel-server-sdk` and `@vercel/global-config` packages
   via the edge-tsc validator.
 inputs:
   body:
