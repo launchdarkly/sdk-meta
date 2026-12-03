@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.34.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.33.0...snippets/v0.34.0) (2026-12-03)
+
+
+### Features
+
+* **snippets:** add flag override snippets for the Java SDK ([#718](https://github.com/launchdarkly/sdk-meta/issues/718)) ([8908d93](https://github.com/launchdarkly/sdk-meta/commit/8908d936c5c98b736fcab119ba982a11739d6f5a))
+
 ## [0.33.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.32.1...snippets/v0.33.0) (2026-12-03)
 
 
