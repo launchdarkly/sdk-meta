@@ -3714,9 +3714,15 @@
   "python-ai-server": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-01T07:25:50Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T20:30:58Z",
-      "eol": null
+      "eol": "2027-12-01T00:00:00Z"
     },
     {
       "major": 1,
