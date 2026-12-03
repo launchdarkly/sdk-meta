@@ -1,5 +1,48 @@
 # Changelog
 
+## [0.33.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.32.1...snippets/v0.33.0) (2026-12-03)
+
+
+### Features
+
+* **snippets:** Add eventUrlTransformer snippets for the JavaScript SDK ([#767](https://github.com/launchdarkly/sdk-meta/issues/767)) ([2f2fd71](https://github.com/launchdarkly/sdk-meta/commit/2f2fd71b032305364cfcde019f1a931274f76dc3))
+
+
+### Bug Fixes
+
+* **snippets:** replace removed trackBedrockConverseMetrics in the Node AI Bedrock snippet ([#752](https://github.com/launchdarkly/sdk-meta/issues/752)) ([316b1ff](https://github.com/launchdarkly/sdk-meta/commit/316b1ff2c409ad362f1db631ac781d0a2ecb2c28))
+* **snippets:** use Go 1.26 for the Go validator ([#765](https://github.com/launchdarkly/sdk-meta/issues/765)) ([146049a](https://github.com/launchdarkly/sdk-meta/commit/146049aea11692995e257d6d0e20e4fc89f780fc))
+
+## [0.32.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.32.0...snippets/v0.32.1) (2026-11-18)
+
+
+### Bug Fixes
+
+* **snippets:** merge the identical Node AI get-summary snippets ([#738](https://github.com/launchdarkly/sdk-meta/issues/738)) ([c6989b1](https://github.com/launchdarkly/sdk-meta/commit/c6989b1aaf93386b432b98a9e6b134bf019c8515))
+
+## [0.32.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.31.0...snippets/v0.32.0) (2026-11-12)
+
+
+### Features
+
+* **snippets:** add flag override snippets for the Python SDK ([#719](https://github.com/launchdarkly/sdk-meta/issues/719)) ([59aba1a](https://github.com/launchdarkly/sdk-meta/commit/59aba1a1ee95ee6ff0313864822d9ce38c6f44e7))
+* **snippets:** add flag override snippets for the Ruby SDK ([#720](https://github.com/launchdarkly/sdk-meta/issues/720)) ([92532b0](https://github.com/launchdarkly/sdk-meta/commit/92532b0eea4dd94c8d3bc7a23d6333f911f37145))
+* **snippets:** Add Go data saving mode snippets for the Amazon S3 data initializer ([#729](https://github.com/launchdarkly/sdk-meta/issues/729)) ([f1e5bb8](https://github.com/launchdarkly/sdk-meta/commit/f1e5bb8fb0148146e1e6cb30ea0a3bec84536a23))
+
+
+### Bug Fixes
+
+* **snippets:** replace removed Node AI SDK tracker methods in aimetrics snippets ([#732](https://github.com/launchdarkly/sdk-meta/issues/732)) ([ba7b5e5](https://github.com/launchdarkly/sdk-meta/commit/ba7b5e5e96fa07bc04ea1eb71d976624fcf8a062))
+
+## [0.31.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.30.1...snippets/v0.31.0) (2026-11-04)
+
+
+### Features
+
+* **snippets:** add flag override snippets for the Go SDK ([#715](https://github.com/launchdarkly/sdk-meta/issues/715)) ([c58ab7e](https://github.com/launchdarkly/sdk-meta/commit/c58ab7e157b0b12cfffa43293b39b059e9d12112))
+* **snippets:** add flag override snippets for the Node.js (server-side) SDK ([#716](https://github.com/launchdarkly/sdk-meta/issues/716)) ([f4887ca](https://github.com/launchdarkly/sdk-meta/commit/f4887ca3fca547c714c297beaf8ba0cbfd00a237))
+* **snippets:** add shared flag override file examples ([#714](https://github.com/launchdarkly/sdk-meta/issues/714)) ([d692d5e](https://github.com/launchdarkly/sdk-meta/commit/d692d5ea3234e8d2ba019ac3373679c314180dc6))
+
 ## [0.30.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.30.0...snippets/v0.30.1) (2026-10-28)
 
 

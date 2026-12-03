@@ -60,9 +60,21 @@
   "android": [
     {
       "major": 5,
+      "minor": 19,
+      "date": "2026-11-20T19:45:52Z",
+      "eol": null
+    },
+    {
+      "major": 5,
+      "minor": 18,
+      "date": "2026-11-02T15:01:04Z",
+      "eol": "2027-11-20T00:00:00Z"
+    },
+    {
+      "major": 5,
       "minor": 17,
       "date": "2026-10-16T16:39:43Z",
-      "eol": null
+      "eol": "2027-11-02T00:00:00Z"
     },
     {
       "major": 5,
@@ -376,9 +388,15 @@
   "browser": [
     {
       "major": 4,
+      "minor": 14,
+      "date": "2026-11-02T18:35:21Z",
+      "eol": null
+    },
+    {
+      "major": 4,
       "minor": 13,
       "date": "2026-10-16T17:07:41Z",
-      "eol": null
+      "eol": "2027-11-02T00:00:00Z"
     },
     {
       "major": 4,
@@ -518,9 +536,15 @@
   "cpp-client-sdk": [
     {
       "major": 3,
+      "minor": 13,
+      "date": "2026-11-09T19:14:36Z",
+      "eol": null
+    },
+    {
+      "major": 3,
       "minor": 12,
       "date": "2026-09-28T18:35:12Z",
-      "eol": null
+      "eol": "2027-11-09T00:00:00Z"
     },
     {
       "major": 3,
@@ -682,9 +706,15 @@
   "cpp-server-sdk": [
     {
       "major": 3,
+      "minor": 15,
+      "date": "2026-11-09T19:19:09Z",
+      "eol": null
+    },
+    {
+      "major": 3,
       "minor": 14,
       "date": "2026-09-28T18:41:02Z",
-      "eol": null
+      "eol": "2027-11-09T00:00:00Z"
     },
     {
       "major": 3,
@@ -956,9 +986,15 @@
   "dotnet-server-sdk": [
     {
       "major": 8,
+      "minor": 18,
+      "date": "2026-11-30T14:10:42Z",
+      "eol": null
+    },
+    {
+      "major": 8,
       "minor": 17,
       "date": "2026-09-17T14:33:02Z",
-      "eol": null
+      "eol": "2027-11-30T00:00:00Z"
     },
     {
       "major": 8,
@@ -1308,9 +1344,15 @@
   "erlang-server-sdk": [
     {
       "major": 3,
+      "minor": 13,
+      "date": "2026-11-20T19:22:25Z",
+      "eol": null
+    },
+    {
+      "major": 3,
       "minor": 12,
       "date": "2026-10-08T21:35:49Z",
-      "eol": null
+      "eol": "2027-11-20T00:00:00Z"
     },
     {
       "major": 3,
@@ -1442,9 +1484,27 @@
   "flutter-client-sdk": [
     {
       "major": 4,
+      "minor": 24,
+      "date": "2026-11-25T20:36:27Z",
+      "eol": null
+    },
+    {
+      "major": 4,
+      "minor": 23,
+      "date": "2026-11-23T18:46:41Z",
+      "eol": "2027-11-25T00:00:00Z"
+    },
+    {
+      "major": 4,
+      "minor": 22,
+      "date": "2026-11-12T20:33:18Z",
+      "eol": "2027-11-23T00:00:00Z"
+    },
+    {
+      "major": 4,
       "minor": 21,
       "date": "2026-09-25T20:40:04Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     },
     {
       "major": 4,
@@ -1621,12 +1681,96 @@
       "eol": "2023-06-23T00:00:00Z"
     }
   ],
+  "go-ai-bedrock-agents": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-bedrock-messages": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-claude-agents": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-claude-messages": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-langchain-agents": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-langchain-messages": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-openai-agents": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-openai-messages": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
+  "go-ai-server": [
+    {
+      "major": 1,
+      "minor": 0,
+      "date": "2026-11-13T22:52:15Z",
+      "eol": null
+    }
+  ],
   "go-server-sdk": [
+    {
+      "major": 7,
+      "minor": 23,
+      "date": "2026-11-16T14:19:14Z",
+      "eol": null
+    },
+    {
+      "major": 7,
+      "minor": 22,
+      "date": "2026-11-06T18:23:29Z",
+      "eol": "2027-11-16T00:00:00Z"
+    },
     {
       "major": 7,
       "minor": 21,
       "date": "2026-10-22T22:28:25Z",
-      "eol": null
+      "eol": "2027-11-06T00:00:00Z"
     },
     {
       "major": 7,
@@ -1988,9 +2132,21 @@
   "java-server-sdk": [
     {
       "major": 7,
+      "minor": 19,
+      "date": "2026-11-20T20:56:30Z",
+      "eol": null
+    },
+    {
+      "major": 7,
+      "minor": 18,
+      "date": "2026-11-12T22:05:31Z",
+      "eol": "2027-11-20T00:00:00Z"
+    },
+    {
+      "major": 7,
       "minor": 17,
       "date": "2026-09-15T13:16:14Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     },
     {
       "major": 7,
@@ -2340,9 +2496,15 @@
   "js-ai-claude-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T21:02:04Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:32Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "js-ai-langchain-agents": [
@@ -2356,9 +2518,15 @@
   "js-ai-langchain-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T21:02:09Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:37Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "js-ai-litellm-agents": [
@@ -2372,9 +2540,15 @@
   "js-ai-litellm-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T21:02:16Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:44Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "js-ai-node": [
@@ -2396,17 +2570,29 @@
   "js-ai-openai-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T21:02:06Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:35Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "js-ai-server": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T21:01:59Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:27Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "js-ai-typesafe": [
@@ -2428,9 +2614,15 @@
   "js-ai-vercel-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T21:02:12Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:40Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "js-client-sdk": [
@@ -2850,9 +3042,15 @@
   "node-server": [
     {
       "major": 9,
+      "minor": 17,
+      "date": "2026-11-19T21:40:19Z",
+      "eol": null
+    },
+    {
+      "major": 9,
       "minor": 16,
       "date": "2026-10-27T20:41:35Z",
-      "eol": null
+      "eol": "2027-11-19T00:00:00Z"
     },
     {
       "major": 9,
@@ -3176,9 +3374,21 @@
   "php-server-sdk": [
     {
       "major": 6,
+      "minor": 13,
+      "date": "2026-11-16T16:33:14Z",
+      "eol": null
+    },
+    {
+      "major": 6,
+      "minor": 12,
+      "date": "2026-11-09T18:44:28Z",
+      "eol": "2027-11-16T00:00:00Z"
+    },
+    {
+      "major": 6,
       "minor": 11,
       "date": "2026-10-21T19:01:25Z",
-      "eol": null
+      "eol": "2027-11-09T00:00:00Z"
     },
     {
       "major": 6,
@@ -3394,9 +3604,15 @@
   "python-ai": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T20:31:00Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:35Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "python-ai-claude-agents": [
@@ -3410,9 +3626,15 @@
   "python-ai-claude-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T20:31:03Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:37Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "python-ai-langchain-agents": [
@@ -3426,9 +3648,15 @@
   "python-ai-langchain-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T20:31:19Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:47Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "python-ai-litellm-agents": [
@@ -3442,9 +3670,15 @@
   "python-ai-litellm-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T20:31:15Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:45Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "python-ai-openai-agents": [
@@ -3458,9 +3692,15 @@
   "python-ai-openai-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T20:31:12Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:42Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "python-ai-opencode-agents": [
@@ -3474,9 +3714,21 @@
   "python-ai-server": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-01T07:25:50Z",
+      "eol": null
+    },
+    {
+      "major": 1,
+      "minor": 1,
+      "date": "2026-11-12T20:30:58Z",
+      "eol": "2027-12-01T00:00:00Z"
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:33Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     }
   ],
   "python-ai-typesafe": [
@@ -3506,9 +3758,27 @@
   "python-server-sdk": [
     {
       "major": 9,
+      "minor": 21,
+      "date": "2026-11-12T21:45:16Z",
+      "eol": null
+    },
+    {
+      "major": 9,
+      "minor": 20,
+      "date": "2026-11-05T22:48:00Z",
+      "eol": "2027-11-12T00:00:00Z"
+    },
+    {
+      "major": 9,
+      "minor": 19,
+      "date": "2026-11-02T18:01:02Z",
+      "eol": "2027-11-05T00:00:00Z"
+    },
+    {
+      "major": 9,
       "minor": 18,
       "date": "2026-09-25T22:52:49Z",
-      "eol": null
+      "eol": "2027-11-02T00:00:00Z"
     },
     {
       "major": 9,
@@ -3834,9 +4104,15 @@
   "react-client-sdk": [
     {
       "major": 4,
+      "minor": 2,
+      "date": "2026-11-03T16:17:20Z",
+      "eol": null
+    },
+    {
+      "major": 4,
       "minor": 1,
       "date": "2026-06-02T14:02:26Z",
-      "eol": null
+      "eol": "2027-11-03T00:00:00Z"
     },
     {
       "major": 4,
@@ -4318,9 +4594,15 @@
   "relay-proxy": [
     {
       "major": 9,
+      "minor": 1,
+      "date": "2026-11-10T20:06:07Z",
+      "eol": null
+    },
+    {
+      "major": 9,
       "minor": 0,
       "date": "2026-10-30T21:38:46Z",
-      "eol": null
+      "eol": "2027-11-10T00:00:00Z"
     },
     {
       "major": 8,
@@ -4760,9 +5042,15 @@
   "ruby-server-sdk": [
     {
       "major": 8,
+      "minor": 20,
+      "date": "2026-11-12T21:35:02Z",
+      "eol": null
+    },
+    {
+      "major": 8,
       "minor": 19,
       "date": "2026-10-15T15:23:35Z",
-      "eol": null
+      "eol": "2027-11-12T00:00:00Z"
     },
     {
       "major": 8,
@@ -5038,9 +5326,15 @@
   "rust-server-sdk": [
     {
       "major": 3,
+      "minor": 4,
+      "date": "2026-11-16T22:03:23Z",
+      "eol": null
+    },
+    {
+      "major": 3,
       "minor": 3,
       "date": "2026-09-17T22:17:51Z",
-      "eol": null
+      "eol": "2027-11-16T00:00:00Z"
     },
     {
       "major": 3,
@@ -5150,9 +5444,15 @@
   "swift-client-sdk": [
     {
       "major": 11,
+      "minor": 8,
+      "date": "2026-11-05T22:08:56Z",
+      "eol": null
+    },
+    {
+      "major": 11,
       "minor": 7,
       "date": "2026-10-08T14:12:08Z",
-      "eol": null
+      "eol": "2027-11-05T00:00:00Z"
     },
     {
       "major": 11,
