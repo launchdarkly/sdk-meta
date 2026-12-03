@@ -13,9 +13,9 @@ description: "XML in section \"Using the Java SDK in OSGi\""
 <dependency>
    <groupId>com.launchdarkly</groupId>
    <artifactId>launchdarkly-java-server-sdk</artifactId>
-   <version>7.19.0</version>
+   <version>7.19.2</version>
 </dependency>
 
 <!-- or in Gradle -->
-"com.launchdarkly:launchdarkly-java-server-sdk:7.19.0"
+"com.launchdarkly:launchdarkly-java-server-sdk:7.19.2"
 ```
