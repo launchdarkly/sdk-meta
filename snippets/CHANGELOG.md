@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.35.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.34.0...snippets/v0.35.0) (2026-12-04)
+
+
+### Features
+
+* **snippets:** Add Apex bridge streaming, scoping, and Relay Proxy snippets ([#771](https://github.com/launchdarkly/sdk-meta/issues/771)) ([91f6b0d](https://github.com/launchdarkly/sdk-meta/commit/91f6b0dbb915df991be54e1366c4d5c45b12c59b))
+
 ## [0.34.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.33.0...snippets/v0.34.0) (2026-12-03)
 
 
