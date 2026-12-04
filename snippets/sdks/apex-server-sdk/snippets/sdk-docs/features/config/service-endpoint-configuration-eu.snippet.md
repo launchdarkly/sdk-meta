@@ -13,7 +13,8 @@ cd bridge && go build .
 # other required export statements...
 
 export LD_BASE_URI='https://sdk.eu.launchdarkly.com'
-export LD_EVENTS_URL='https://events.eu.launchdarkly.com'
+export LD_EVENTS_URI='https://events.eu.launchdarkly.com'
+export LD_STREAM_URI='https://stream.eu.launchdarkly.com'
 
 ./bridge
 ```
