@@ -11,5 +11,5 @@ validation:
 
 ```ts
 import { init } from '@launchdarkly/vercel-server-sdk'
-import { createClient } from '@vercel/edge-config'
+import { createClient } from '@vercel/global-config'
 ```

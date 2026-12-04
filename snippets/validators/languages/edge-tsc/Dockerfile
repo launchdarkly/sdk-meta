@@ -42,7 +42,7 @@ RUN npm init -y >/dev/null 2>&1 \
         @launchdarkly/js-server-sdk-common@${LD_JS_SERVER_SDK_COMMON_VERSION} \
         @launchdarkly/openfeature-cloudflare-server@${LD_OPENFEATURE_CLOUDFLARE_VERSION} \
         @openfeature/server-sdk@${OPENFEATURE_SERVER_SDK_VERSION} \
-        @vercel/edge-config \
+        @vercel/global-config \
         @cloudflare/workers-types \
         @fastly/js-compute \
         @types/node

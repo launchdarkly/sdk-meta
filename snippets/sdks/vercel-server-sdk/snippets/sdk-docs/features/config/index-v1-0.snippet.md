@@ -10,14 +10,14 @@ validation:
 ---
 
 ```typescript
-import { createClient } from '@vercel/edge-config';
+import { createClient } from '@vercel/global-config';
 import { BasicLogger, init, LDOptions } from '@launchdarkly/vercel-server-sdk';
 
-const edgeConfigClient = createClient(process.env.EDGE_CONFIG);
+const globalConfigClient = createClient(process.env.GLOBAL_CONFIG ?? process.env.EDGE_CONFIG);
 
 const options: LDOptions = {
   logger: new BasicLogger({ destination: console.log }),
 };
 
-client = init('example-client-side-id', edgeConfigClient, options);
+client = init('example-client-side-id', globalConfigClient, options);
 ```

@@ -11,5 +11,5 @@ validation:
 
 ```js
 const { init } = require('@launchdarkly/vercel-server-sdk')
-const { createClient } = require('@vercel/edge-config')
+const { createClient } = require('@vercel/global-config')
 ```

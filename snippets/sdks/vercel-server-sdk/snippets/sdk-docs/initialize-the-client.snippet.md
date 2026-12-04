@@ -10,8 +10,8 @@ validation:
 ---
 
 ```js
-const edgeConfigClient = createClient(process.env.EDGE_CONFIG)
-const ldClient = init('example-client-side-id', edgeConfigClient)
+const globalConfigClient = createClient(process.env.GLOBAL_CONFIG ?? process.env.EDGE_CONFIG)
+const ldClient = init('example-client-side-id', globalConfigClient)
 
 await ldClient.waitForInitialization()
 ```

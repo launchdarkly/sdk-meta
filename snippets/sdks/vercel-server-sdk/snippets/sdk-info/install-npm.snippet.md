@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-npm i @launchdarkly/vercel-server-sdk
+npm i @launchdarkly/vercel-server-sdk @vercel/global-config
 ```
