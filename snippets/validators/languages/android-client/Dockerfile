@@ -117,8 +117,8 @@ COPY languages/android-client/test/HelloAppTest.kt \
 COPY languages/android-client/gradle-init/maven-central-mirror.gradle \
         /root/.gradle/init.d/maven-central-mirror.gradle
 RUN printf '%s\n' \
-        'systemProp.org.gradle.internal.network.retry.max.attempts=6' \
-        'systemProp.org.gradle.internal.network.retry.initial.backOff=2000' \
+        'systemProp.org.gradle.internal.repository.max.tentatives=6' \
+        'systemProp.org.gradle.internal.repository.initial.backoff=2000' \
         >> /root/.gradle/gradle.properties
 
 # Pre-warm: pull deps and compile the baseline scaffold so the gradle
