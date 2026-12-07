@@ -1038,6 +1038,11 @@
       "introduced": "5.0",
       "removed": null
     },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "7.18",
+      "removed": null
+    },
     "hooks": {
       "deprecated": null,
       "introduced": "7.3",
@@ -1307,6 +1312,11 @@
     "flagChanges": {
       "deprecated": null,
       "introduced": "5.0",
+      "removed": null
+    },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "7.20",
       "removed": null
     },
     "hooks": {
@@ -1813,6 +1823,11 @@
       "introduced": "1.0",
       "removed": null
     },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "9.15",
+      "removed": null
+    },
     "hooks": {
       "deprecated": null,
       "introduced": "9.3",
@@ -2240,6 +2255,11 @@
       "introduced": "9.1",
       "removed": null
     },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "9.21",
+      "removed": null
+    },
     "hooks": {
       "deprecated": null,
       "introduced": "9.4",
@@ -2653,6 +2673,11 @@
     "flagChanges": {
       "deprecated": null,
       "introduced": "2.0",
+      "removed": null
+    },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "8.20",
       "removed": null
     },
     "hooks": {
