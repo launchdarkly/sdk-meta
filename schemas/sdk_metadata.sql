@@ -137,6 +137,7 @@ INSERT INTO sdk_feature_info (id, name, description) VALUES
     ('fdv2', 'Data Saving Mode', 'Our second generation flag delivery protocol.'),
     ('fileDataSource', 'Reading flags from a file', 'Use flag values, specified in JSON or YAML files, for all flag evaluations. Useful for testing or prototyping; do not use in production.'),
     ('flagChanges', 'Subscribing to flag changes', 'Use a listener pattern to subscribe to flag change notifications.'),
+    ('flagOverrides', 'Flag overrides', 'Force individual flags and segments to definitions from local files, whether or not the SDK can reach LaunchDarkly. Other flags keep using LaunchDarkly data. Experimental.'),
     ('hooks', 'Hooks', 'Define callbacks that are executed by the SDK at various points of interest, usually for metrics or tracing.'),
     ('inlineContextCustomEvents', 'Inline Context In Custom Events', 'The SDK will inline the context inside custom events.'),
     ('inlineContextEvaluationEvents', 'Inline Context In Evaluation Events', 'The SDK will inline the context inside evaluation events.'),
