@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.15](https://github.com/launchdarkly/sdk-meta/compare/api/v0.7.14...api/v0.7.15) (2026-12-07)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#769](https://github.com/launchdarkly/sdk-meta/issues/769)) ([6c62602](https://github.com/launchdarkly/sdk-meta/commit/6c626024815ad10be0f11f75fd77eedd49b4675f))
+* **metadata:** ingest new data and regenerate products ([#775](https://github.com/launchdarkly/sdk-meta/issues/775)) ([bc63776](https://github.com/launchdarkly/sdk-meta/commit/bc63776f7079e097ac9295f29a0950b4b9e70b58))
+
 ## [0.7.14](https://github.com/launchdarkly/sdk-meta/compare/api/v0.7.13...api/v0.7.14) (2026-12-03)
 
 
