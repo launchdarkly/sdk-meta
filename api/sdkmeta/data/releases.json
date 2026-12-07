@@ -344,9 +344,15 @@
   "apex-server-sdk": [
     {
       "major": 1,
+      "minor": 7,
+      "date": "2026-12-04T17:37:07Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 6,
       "date": "2026-09-09T16:55:49Z",
-      "eol": null
+      "eol": "2027-12-04T00:00:00Z"
     },
     {
       "major": 1,
@@ -986,9 +992,15 @@
   "dotnet-server-sdk": [
     {
       "major": 8,
+      "minor": 19,
+      "date": "2026-12-04T16:31:53Z",
+      "eol": null
+    },
+    {
+      "major": 8,
       "minor": 18,
       "date": "2026-11-30T14:10:42Z",
-      "eol": null
+      "eol": "2027-12-04T00:00:00Z"
     },
     {
       "major": 8,
@@ -2132,9 +2144,15 @@
   "java-server-sdk": [
     {
       "major": 7,
+      "minor": 20,
+      "date": "2026-12-03T22:26:22Z",
+      "eol": null
+    },
+    {
+      "major": 7,
       "minor": 19,
       "date": "2026-11-20T20:56:30Z",
-      "eol": null
+      "eol": "2027-12-03T00:00:00Z"
     },
     {
       "major": 7,
@@ -2584,9 +2602,15 @@
   "js-ai-server": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-03T18:32:23Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T21:01:59Z",
-      "eol": null
+      "eol": "2027-12-03T00:00:00Z"
     },
     {
       "major": 1,
