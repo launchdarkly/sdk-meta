@@ -10,6 +10,6 @@ validation:
 ---
 
 ```js
-const ldClient = init('example-client-side-id', edgeConfigClient, { sendEvents: true });
+const ldClient = init('example-client-side-id', globalConfigClient, { sendEvents: true });
 await ldClient.waitForInitialization();
 ```
