@@ -15,7 +15,7 @@ validation:
 // Add the code below to your main.js file.
 import { createApp } from 'vue';
 import App from './App.vue';
-import { LDPlugin } from 'launchdarkly-vue-client-sdk';
+import { LDVuePlugin } from '@launchdarkly/vue-client-sdk';
 
 const app = createApp(App);
 
@@ -27,7 +27,7 @@ const context = {
 };
 
 // This is your client-side ID.
-app.use(LDPlugin, {
+app.use(LDVuePlugin, {
   clientSideID: 'YOUR_CLIENT_SIDE_ID',
   context: context
 });

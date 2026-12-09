@@ -7,18 +7,14 @@ file: vue-client-sdk/init-env-observability.txt
 description: |
   Client initialization snippet for vue-client-sdk with the observability
   and session replay plugins, reading the client-side ID from an
-  environment variable. Not validated, for the same reason as
-  vue-client-sdk/sdk-info/init-env: the browser bundle leaves
-  process.env.LAUNCHDARKLY_CLIENT_SIDE_ID undefined, and LDPlugin throws
-  synchronously on a missing clientSideID during `app.use(...)`, before
-  `app.mount(...)`, so even vue-syntax-only's App.vue sentinel never renders.
+  Vite environment variable. Not validated: requires the app's build-time environment.
 ---
 
 ```javascript
 // Add the code below to your main.js file.
 import { createApp } from 'vue';
 import App from './App.vue';
-import { LDPlugin } from 'launchdarkly-vue-client-sdk';
+import { LDVuePlugin } from '@launchdarkly/vue-client-sdk';
 import Observability from '@launchdarkly/observability';
 import SessionReplay from '@launchdarkly/session-replay';
 
@@ -31,13 +27,12 @@ const context = {
   name: 'Sandy',
 };
 
-// Reads your client-side ID from the LAUNCHDARKLY_CLIENT_SIDE_ID
-// environment variable, so one build can run in every environment.
+// Vite reads VITE_LAUNCHDARKLY_CLIENT_SIDE_ID from your environment at build time.
 // privacySetting 'strict' masks all text and inputs in session replays.
-app.use(LDPlugin, {
-  clientSideID: process.env.LAUNCHDARKLY_CLIENT_SIDE_ID,
+app.use(LDVuePlugin, {
+  clientSideID: import.meta.env.VITE_LAUNCHDARKLY_CLIENT_SIDE_ID,
   context: context,
-  options: {
+  ldOptions: {
     plugins: [
       new Observability(),
       new SessionReplay({ privacySetting: 'strict' }),

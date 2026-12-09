@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-pnpm i launchdarkly-vue-client-sdk
+pnpm i @launchdarkly/vue-client-sdk
 ```

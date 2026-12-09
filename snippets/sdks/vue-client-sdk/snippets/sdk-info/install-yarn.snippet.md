@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-yarn add launchdarkly-vue-client-sdk
+yarn add @launchdarkly/vue-client-sdk
 ```

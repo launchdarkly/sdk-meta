@@ -15,7 +15,7 @@ validation:
 // Add the code below to your main.js file.
 import { createApp } from 'vue';
 import App from './App.vue';
-import { LDPlugin } from 'launchdarkly-vue-client-sdk';
+import { LDVuePlugin } from '@launchdarkly/vue-client-sdk';
 import Observability from '@launchdarkly/observability';
 import SessionReplay from '@launchdarkly/session-replay';
 
@@ -30,10 +30,10 @@ const context = {
 
 // This is your client-side ID.
 // privacySetting 'strict' masks all text and inputs in session replays.
-app.use(LDPlugin, {
+app.use(LDVuePlugin, {
   clientSideID: 'YOUR_CLIENT_SIDE_ID',
   context: context,
-  options: {
+  ldOptions: {
     plugins: [
       new Observability(),
       new SessionReplay({ privacySetting: 'strict' }),
