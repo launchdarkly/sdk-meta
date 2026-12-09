@@ -9,11 +9,11 @@ validation:
 ---
 
 ```ts
-import * as ld from 'launchdarkly-node-client-sdk';
+import * as ld from '@launchdarkly/node-client-sdk';
 
 const options: ld.LDOptions = {
-  streamUrl: 'https://your-relay-proxy.com:8030',
-  baseUrl: 'https://your-relay-proxy.com:8030',
-  eventsUrl: 'https://your-relay-proxy.com:8030',
+  streamUri: 'https://your-relay-proxy.com:8030',
+  baseUri: 'https://your-relay-proxy.com:8030',
+  eventsUri: 'https://your-relay-proxy.com:8030',
 };
 ```

@@ -10,11 +10,11 @@ validation:
 ---
 
 ```ts
-import * as ld from 'launchdarkly-node-client-sdk';
+import * as ld from '@launchdarkly/node-client-sdk';
 
 const options: ld.LDOptions = {
-  streamUrl: 'https://clientstream.launchdarkly.us',
-  baseUrl: 'https://clientsdk.launchdarkly.us',
-  eventsUrl: 'https://events.launchdarkly.us',
+  streamUri: 'https://clientstream.launchdarkly.us',
+  baseUri: 'https://clientsdk.launchdarkly.us',
+  eventsUri: 'https://events.launchdarkly.us',
 };
 ```

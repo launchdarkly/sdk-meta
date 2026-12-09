@@ -10,8 +10,11 @@ validation:
 ---
 
 ```javascript
-const options = { evaluationReasons: true };
-const client = LDClient.initialize('example-client-side-id', user, options);
+import { createClient } from '@launchdarkly/node-client-sdk';
+
+const options = { withReasons: true };
+const client = createClient('example-client-side-id', context, options);
+await client.start({ timeout: 5 });
 
 const detail = client.variationDetail('example-flag-key', false);
 

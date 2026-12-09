@@ -9,11 +9,9 @@ validation:
 ---
 
 ```js
-const client = LDClient.initialize(
-  'example-client-side-id',
-  context,
-  {
-    bootstrap: 'localStorage'
-  }
-);
+import { createClient } from '@launchdarkly/node-client-sdk';
+
+const options = { localStoragePath: './cache' };
+const client = createClient('example-client-side-id', context, options);
+client.start();
 ```

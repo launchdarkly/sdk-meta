@@ -10,14 +10,15 @@ validation:
 ---
 
 ```javascript
-const LaunchDarkly = require('launchdarkly-node-client-sdk');
+import { basicLogger, createClient } from '@launchdarkly/node-client-sdk';
 
 const options = {
-  logger: LaunchDarkly.basicLogger({
+  logger: basicLogger({
     level: 'debug',
   }),
 };
 
-const client = LaunchDarkly.initialize( 'example-client-side-id', user, options);
+const client = createClient('example-client-side-id', context, options);
+client.start();
 
 ```

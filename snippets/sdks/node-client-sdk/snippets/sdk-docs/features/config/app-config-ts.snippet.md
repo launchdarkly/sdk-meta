@@ -10,13 +10,14 @@ validation:
 ---
 
 ```ts
-import * as LDClient from 'launchdarkly-node-client-sdk';
+import * as ld from '@launchdarkly/node-client-sdk';
 
-const options: LDClient.LDOptions = {
-  application: {
+const options: ld.LDOptions = {
+  applicationInfo: {
     id: "authentication-service",
     version: "1.0.0"
   }
 };
-const client = LDClient.initialize('example-client-side-id', context, options);
+const client = ld.createClient('example-client-side-id', context, options);
+client.start();
 ```

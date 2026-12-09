@@ -11,9 +11,9 @@ validation:
 
 ```js
 const options = {
-  streamUrl: 'https://clientstream.launchdarkly.us',
-  baseUrl: 'https://clientsdk.launchdarkly.us',
-  eventsUrl: 'https://events.launchdarkly.us'
+  streamUri: 'https://clientstream.launchdarkly.us',
+  baseUri: 'https://clientsdk.launchdarkly.us',
+  eventsUri: 'https://events.launchdarkly.us'
 };
 
 ```
