@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.16](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.15...api-js/v0.6.16) (2026-12-09)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#777](https://github.com/launchdarkly/sdk-meta/issues/777)) ([586c92c](https://github.com/launchdarkly/sdk-meta/commit/586c92c327a4a96f71348286f4dd515f8105f5e3))
+
 ## [0.6.15](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.14...api-js/v0.6.15) (2026-12-07)
 
 
