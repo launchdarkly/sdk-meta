@@ -10,5 +10,5 @@ validation:
 ---
 
 ```groovy
-implementation group: 'com.launchdarkly', name: 'launchdarkly-openfeature-serverprovider', version: '2.0.1'
+implementation group: 'com.launchdarkly', name: 'launchdarkly-openfeature-serverprovider', version: '2.0.2'
 ```
