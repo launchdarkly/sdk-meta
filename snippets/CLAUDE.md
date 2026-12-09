@@ -167,12 +167,16 @@ image-prefix: sdk-snippets/python-validator   # docker mode only
 - `mode: native` — Go validator execs `harness/run.sh` on the host and passes `$SNIPPET_DIR` plus the LD env vars. Used by `ios-client` (xcodebuild + Simulator can't run in Linux). No `image-prefix`.
 - `runs-on` — hint for the CI matrix; the Go validator itself does not read it.
 - `image-prefix` — required for docker mode; local image tag.
+- `build-cache: gha` — optional, docker mode only. In CI, the image layers go to the GitHub Actions cache, one cache scope per runtime. The CLI uses the cache only when `SNIPPETS_BUILDX_BUILDER` names a buildx builder; otherwise, and on every local run, it does a plain `docker build`. Set it on validators whose image build is slow. The Haskell validators set it, because their `cabal build --only-dependencies` step takes about 7 minutes per image. A runtime that sets it needs the `build-cache: true` field on its CI matrix row and an entry in `.github/workflows/snippets-validator-cache.yml`.
 
 ### Dockerfile pattern
 
-1. `FROM` a runtime-appropriate base (`python:3.11-slim`, `node:20-bookworm-slim`, `node:22-bookworm`, `mcr.microsoft.com/playwright:v1.59.1-noble`, `eclipse-temurin:17-jdk-noble`).
+1. Use a runtime-appropriate base through a pre-`FROM` build argument. Base tags live in `validators/shared/versions/images.env`; declare the matching `ARG` with no inline default before `FROM ${ARG}`. The validator CLI supplies the value automatically, and `validators/build.sh <runtime>` is the supported equivalent for human Docker builds. Node bases are on the 22 line or newer because npm 12 — required by the install quarantine below — declares `engines.node: ^22.22.2 || ^24.15.0 || >=26.0.0`.
+   - Keep pins split by category: LaunchDarkly SDK packages live in `shared/versions/sdks.env`, other npm package and package-manager pins live in `shared/versions/npm.env`, non-npm toolchain/download pins live in `shared/versions/toolchains.env`, and image tags live in `shared/versions/images.env`. Copy and source the relevant env file in the image rather than duplicating values in Dockerfiles. For Playwright validators, the image tag and `PLAYWRIGHT_VERSION` npm pin move together.
+   - `sdks.env` entries float on a major family instead of pinning a release: `KEY=<registry>:<package>@<family>`, e.g. `LD_JS_CLIENT_SDK_VERSION=npm:@launchdarkly/js-client-sdk@4` (newest stable 4.x.y) or `npm:@launchdarkly/fastly-server-sdk@0.2` for 0.x packages. Supported registries are `npm`, `pub`, `maven` (`<group>:<artifact>`), `hackage`, `hex`, `luarocks` (`<user>/<rock>`), and `github-tag` (`<owner>/<repo>:<tag-prefix>`, which passes the full tag, for `git clone --branch`). Before each image build the CLI resolves the family against the registry, prints `resolved <spec> -> <version>`, passes the exact release as the `ARG`, and hashes it into the image tag, so a new release rebuilds cached images. Legacy snippet families (`-v2`, `-v3`, legacy JS/React) keep their own entry pinned to their own major. `sdks.env` is never copied into images; consume the resolved `ARG` instead.
+   - If the image installs npm packages at build time or from a harness, source `npm.env`, install npm 12, and write `/root/.npmrc` with `min-release-age=3` plus `min-release-age-exclude[]=@launchdarkly/*`, `min-release-age-exclude[]=launchdarkly-*`, and `min-release-age-exclude[]=highlight.run`. Third-party packages are held for three days; LaunchDarkly packages stay installable the moment they publish, which is the point of these validators. `highlight.run` is LaunchDarkly-owned too: `@launchdarkly/observability` and `@launchdarkly/session-replay` pin it to an exact version from the same release train, so it must bypass the cooldown or a fresh observability release fails to install for three days. The config is user-level, not project-level, because harnesses install inside a `mktemp` workdir. Repeated `.npmrc` keys overwrite each other — the `[]=` array syntax is load-bearing.
 2. Install OS packages: `apt-get update ... && apt-get install ... && rm -rf /var/lib/apt/lists/*`. `android-client` uses `Acquire::Retries=5` and curl `--retry 3` for flaky noble mirrors.
-3. Layer additional toolchains as needed. `shell-install` adds Go via the upstream tarball, pip via `python3-pip`, and `corepack prepare pnpm@9 --activate` + a `yarn@1` pin compatible with Node 20.
+3. Layer additional toolchains as needed. `shell-install` builds on the centralized `NODE_BOOKWORM_SLIM_IMAGE`, adds Go via the upstream tarball, pip via `python3-pip`, and sources `toolchains.env` for the Go and Gradle pins. It sources `npm.env` for npm 12, `corepack prepare pnpm@11 --activate`, and the classic `yarn@1` pin. The 22 line is deliberate: it still bundles corepack (Node 25 drops it), and Node 20 is below the `engines.node` floor that `@napi-rs/lzma` — pulled in transitively by the Fastly SDK — enforces on yarn installs. pnpm is pinned to 11 for the quarantine: `minimumReleaseAge` landed in 10.16, and 11 reads the documented `/root/.config/pnpm/config.yaml` (4320 minutes, with `minimumReleaseAgeExclude` for the LaunchDarkly globs). yarn stays on the classic line every install snippet uses, which has no age gate — that path is ungated.
 4. Pre-bake a project dir with the SDK and dev deps pre-installed so per-validate cycles stay fast. Examples:
    - `js-client` writes `package.json` / `tsdown.config.ts` / `tsconfig.json` / placeholder `src/app.ts` + `index.html` under `/opt/hello-js`, then `npm install` and a pre-warm `npm run build`.
    - `react-native-client` writes `package.json` / `babel.config.js` / `jest.setup.js` / `tsconfig.json` + placeholder `App.tsx` and `src/welcome.tsx` under `/opt/hello-react-native` and runs `npm install`.
@@ -185,7 +189,7 @@ COPY languages/<runtime>/harness /harness
 ENTRYPOINT ["/harness/run.sh"]
 ```
 
-Build context is `validators/` (see the comment in `python/Dockerfile`), which is why paths are `shared/` and `languages/<runtime>/...`. Pin SDK + toolchain versions as `ARG`s (`LD_JS_CLIENT_SDK_VERSION`, `LD_RN_SDK_VERSION`, `LD_ANDROID_SDK_VERSION`, `CMDLINE_TOOLS_VERSION`, `ROBOLECTRIC_VERSION`, ...).
+Build context is `validators/` (see the comment in `python/Dockerfile`), which is why paths are `shared/` and `languages/<runtime>/...`. Centralize pins in `shared/versions/sdks.env`, `shared/versions/npm.env`, `shared/versions/images.env`, or `shared/versions/toolchains.env`; the CLI passes only values for `ARG`s declared by the selected Dockerfile. `validators/build.sh` gets its args from `snippets validator-build-args <runtime>`, so it needs Go and resolves SDK families the same way.
 
 ### harness/run.sh contract
 
@@ -331,6 +335,8 @@ func resolveSDKsFS(sdksFlag string) fs.FS {
 
 ## CI: `.github/workflows/snippets-validate.yml`
 
+A pull request run can read Actions caches from main but not from other pull requests. `.github/workflows/snippets-validator-cache.yml` builds the `build-cache: gha` images with `snippets validator-build` on pushes to main and daily, so pull requests start with a warm cache.
+
 Triggers on PRs touching `snippets/**` or the workflow itself, plus `workflow_dispatch`. Concurrency group cancels prior runs on the same ref. Permissions: `id-token: write` (OIDC) and `contents: read`.
 
 One job `validate` with `fail-fast: false` and an `include:`-only matrix.
@@ -346,6 +352,7 @@ One job `validate` with `fail-fast: false` and an `include:`-only matrix.
 | `snippet_skip` | – | Exclude one bound snippet. Note: matrix key uses underscore; CLI flag uses `--snippet-skip` (dash). |
 | `group` | – | Restrict to one group (`sdk-info`, `sdk-docs`, ...). |
 | `label` | – | Overrides the job name. **Required** when multiple rows share an `sdk` so artifacts don't collide. |
+| `build-cache` | – | `true` sets up buildx and the Actions cache for validators whose `runner.yaml` sets `build-cache: gha`. |
 
 Job name renders as `${{ matrix.label || matrix.sdk }}`. Rows are grouped in the file by purpose: server-key SDKs, JS client, mobile-key dotnet, shell-install-only (dotnet-server-sdk with an unused `key-type: server`), client/mobile init-binding SDKs, the three iOS rows, the android row, and the sdk-docs-syntax-only block at the bottom.
 
@@ -440,10 +447,6 @@ go test ./...
 ### Commit messages
 
 Conventional Commits with `snippets` scope: `feat(snippets): …`, `fix(snippets): …`, `chore(snippets): …`, `docs(snippets): …`. The release-please config drives `snippets/CHANGELOG.md` and the `snippets/vX.Y.Z` release from these.
-
-### Port-notes files
-
-When porting snippets from gonfalon, drop a `<sdk>/PORT-NOTES.md` (or per-snippet sibling notes) so the next agent has a paper trail of what changed and why. Don't litter the snippet bodies themselves with porting commentary — describe behavior in code comments, history in the notes file.
 
 ### When the existing validator can't validate a snippet
 

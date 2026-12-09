@@ -75,6 +75,16 @@ CREATE TABLE sdk_wrappers (
     wrapper TEXT
 );
 
+-- Package names an AI SDK reports as aiSdkName in the $ld:ai:sdk:info custom event.
+-- The name alone is not unique: the Python and Ruby AI SDKs both report
+-- "launchdarkly-server-sdk-ai". Products pair each name with the SDK's languages
+-- so that aiSdkLanguage can tell them apart.
+CREATE TABLE sdk_ai_sdk_names (
+    id TEXT NOT NULL,
+    name TEXT NOT NULL,
+    PRIMARY KEY (id, name)
+);
+
 INSERT INTO sdk_popularity (id, popularity) VALUES
     ('react-client-sdk', 1),
     ('node-server', 2),
@@ -105,6 +115,7 @@ INSERT INTO sdk_type_info (type, description) VALUES
                                               ('client-side', 'Primarily used for user-facing application.'),
                                               ('edge', 'Primarily used to delivery flag payloads to edge services.'),
                                               ('ai', 'Used for AI/ML integrations.'),
+                                              ('ai-provider', 'A provider integration for an AI SDK, such as an OpenAI or Anthropic handler.'),
                                               ('open-feature-provider', 'Used for OpenFeature providers.'),
                                               ('relay', 'Special case for Relay Proxy.'),
                                               ('server-side', 'Primarily used for server-side applications.');
@@ -126,6 +137,7 @@ INSERT INTO sdk_feature_info (id, name, description) VALUES
     ('fdv2', 'Data Saving Mode', 'Our second generation flag delivery protocol.'),
     ('fileDataSource', 'Reading flags from a file', 'Use flag values, specified in JSON or YAML files, for all flag evaluations. Useful for testing or prototyping; do not use in production.'),
     ('flagChanges', 'Subscribing to flag changes', 'Use a listener pattern to subscribe to flag change notifications.'),
+    ('flagOverrides', 'Flag overrides', 'Force individual flags and segments to definitions from local files, whether or not the SDK can reach LaunchDarkly. Other flags keep using LaunchDarkly data. Experimental.'),
     ('hooks', 'Hooks', 'Define callbacks that are executed by the SDK at various points of interest, usually for metrics or tracing.'),
     ('inlineContextCustomEvents', 'Inline Context In Custom Events', 'The SDK will inline the context inside custom events.'),
     ('inlineContextEvaluationEvents', 'Inline Context In Evaluation Events', 'The SDK will inline the context inside evaluation events.'),

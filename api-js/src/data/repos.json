@@ -29,6 +29,9 @@
   "dotnet-server-sdk": {
     "github": "launchdarkly/dotnet-core"
   },
+  "dotnet-server-sdk-ai": {
+    "github": "launchdarkly/dotnet-core"
+  },
   "electron": {
     "github": "launchdarkly/electron-client-sdk"
   },
@@ -41,14 +44,86 @@
   "flutter-client-sdk": {
     "github": "launchdarkly/flutter-client-sdk"
   },
+  "go-ai-bedrock-agents": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-bedrock-messages": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-claude-agents": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-claude-messages": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-langchain-agents": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-langchain-messages": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-openai-agents": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-openai-messages": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
+  "go-ai-server": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
   "go-server-sdk": {
     "github": "launchdarkly/go-server-sdk"
+  },
+  "go-server-sdk-ai": {
+    "github": "launchdarkly/go-server-sdk-ai"
   },
   "haskell-server-sdk": {
     "github": "launchdarkly/haskell-server-sdk"
   },
   "java-server-sdk": {
     "github": "launchdarkly/java-core"
+  },
+  "java-server-sdk-ai": {
+    "github": "launchdarkly/java-core"
+  },
+  "js-ai-claude-agents": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-claude-messages": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-langchain-agents": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-langchain-messages": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-litellm-agents": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-litellm-messages": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-node": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-openai-agents": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-openai-messages": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-server": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-typesafe": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-vercel-agents": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-vercel-messages": {
+    "github": "launchdarkly/js-ai-sdk"
   },
   "js-client-sdk": {
     "github": "launchdarkly/js-client-sdk"
@@ -57,7 +132,7 @@
     "github": "launchdarkly/lua-server-sdk"
   },
   "node-client-sdk": {
-    "github": "launchdarkly/node-client-sdk"
+    "github": "launchdarkly/js-core"
   },
   "node-server": {
     "github": "launchdarkly/js-core"
@@ -65,8 +140,53 @@
   "php-server-sdk": {
     "github": "launchdarkly/php-server-sdk"
   },
+  "python-ai": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-claude-agents": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-claude-messages": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-langchain-agents": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-langchain-messages": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-litellm-agents": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-litellm-messages": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-openai-agents": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-openai-messages": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-opencode-agents": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-server": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-typesafe": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-vercel-agents": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-vercel-messages": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
   "python-server-sdk": {
     "github": "launchdarkly/python-server-sdk"
+  },
+  "python-server-sdk-ai": {
+    "github": "launchdarkly/python-server-sdk-ai"
   },
   "react-client-sdk": {
     "github": "launchdarkly/js-core"
@@ -82,6 +202,9 @@
   },
   "ruby-server-sdk": {
     "github": "launchdarkly/ruby-server-sdk"
+  },
+  "ruby-server-sdk-ai": {
+    "github": "launchdarkly/ruby-server-sdk-ai"
   },
   "rust-server-sdk": {
     "github": "launchdarkly/rust-server-sdk"
@@ -102,6 +225,6 @@
     "github": "launchdarkly/js-core"
   },
   "vue": {
-    "github": "launchdarkly/vue-client-sdk"
+    "github": "launchdarkly/js-core"
   }
 }

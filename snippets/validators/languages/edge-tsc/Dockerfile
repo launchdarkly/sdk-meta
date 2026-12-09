@@ -10,10 +10,22 @@
 # run in edge runtimes (Workers, Compute@Edge, EdgeWorkers, Vercel Edge)
 # that can't execute against a live LD environment in CI, so type-checking
 # against the real published types is the strongest validation available.
-FROM node:20-bookworm-slim
+ARG NODE_BOOKWORM_SLIM_IMAGE
+FROM ${NODE_BOOKWORM_SLIM_IMAGE}
+
+COPY shared/versions/npm.env /versions/npm.env
+RUN . /versions/npm.env && npm install -g npm@"$NPM_VERSION" \
+ && printf 'min-release-age=3\nmin-release-age-exclude[]=@launchdarkly/*\nmin-release-age-exclude[]=launchdarkly-*\nmin-release-age-exclude[]=highlight.run\n' > /root/.npmrc
 
 # Pin so the validator is reproducible; bump for newer TS syntax support.
-ARG TYPESCRIPT_VERSION=5.7.2
+ARG EDGE_TSC_TYPESCRIPT_VERSION
+ARG LD_AKAMAI_EDGEKV_SDK_VERSION
+ARG LD_CLOUDFLARE_SDK_VERSION
+ARG LD_FASTLY_SDK_VERSION
+ARG LD_VERCEL_SDK_VERSION
+ARG LD_JS_SERVER_SDK_COMMON_VERSION
+ARG LD_OPENFEATURE_CLOUDFLARE_VERSION
+ARG OPENFEATURE_SERVER_SDK_VERSION
 
 WORKDIR /opt/edge-tsc
 # --legacy-peer-deps: the four edge SDKs pin overlapping ranges of the
@@ -22,13 +34,15 @@ WORKDIR /opt/edge-tsc
 # lenient install is fine.
 RUN npm init -y >/dev/null 2>&1 \
     && npm install --no-audit --no-fund --no-progress --legacy-peer-deps \
-        typescript@${TYPESCRIPT_VERSION} \
-        @launchdarkly/akamai-server-edgekv-sdk \
-        @launchdarkly/cloudflare-server-sdk \
-        @launchdarkly/fastly-server-sdk \
-        @launchdarkly/vercel-server-sdk \
-        @launchdarkly/js-server-sdk-common \
-        @vercel/edge-config \
+        typescript@${EDGE_TSC_TYPESCRIPT_VERSION} \
+        @launchdarkly/akamai-server-edgekv-sdk@${LD_AKAMAI_EDGEKV_SDK_VERSION} \
+        @launchdarkly/cloudflare-server-sdk@${LD_CLOUDFLARE_SDK_VERSION} \
+        @launchdarkly/fastly-server-sdk@${LD_FASTLY_SDK_VERSION} \
+        @launchdarkly/vercel-server-sdk@${LD_VERCEL_SDK_VERSION} \
+        @launchdarkly/js-server-sdk-common@${LD_JS_SERVER_SDK_COMMON_VERSION} \
+        @launchdarkly/openfeature-cloudflare-server@${LD_OPENFEATURE_CLOUDFLARE_VERSION} \
+        @openfeature/server-sdk@${OPENFEATURE_SERVER_SDK_VERSION} \
+        @vercel/global-config \
         @cloudflare/workers-types \
         @fastly/js-compute \
         @types/node

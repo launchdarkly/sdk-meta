@@ -1,5 +1,222 @@
 # Changelog
 
+## [0.6.15](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.14...api-js/v0.6.15) (2026-12-07)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#769](https://github.com/launchdarkly/sdk-meta/issues/769)) ([6c62602](https://github.com/launchdarkly/sdk-meta/commit/6c626024815ad10be0f11f75fd77eedd49b4675f))
+* **metadata:** ingest new data and regenerate products ([#775](https://github.com/launchdarkly/sdk-meta/issues/775)) ([bc63776](https://github.com/launchdarkly/sdk-meta/commit/bc63776f7079e097ac9295f29a0950b4b9e70b58))
+
+## [0.6.14](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.13...api-js/v0.6.14) (2026-12-03)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#739](https://github.com/launchdarkly/sdk-meta/issues/739)) ([00d8c83](https://github.com/launchdarkly/sdk-meta/commit/00d8c834b39fd6f940911c6842deb84f3e696d65))
+* **metadata:** ingest new data and regenerate products ([#754](https://github.com/launchdarkly/sdk-meta/issues/754)) ([0421fb1](https://github.com/launchdarkly/sdk-meta/commit/0421fb15c66f24b023e203d3f895fcb60da52ffc))
+* **metadata:** ingest new data and regenerate products ([#761](https://github.com/launchdarkly/sdk-meta/issues/761)) ([f29e8e1](https://github.com/launchdarkly/sdk-meta/commit/f29e8e16db8c26c65a7db9c1730e6a33000631dc))
+* **metadata:** ingest new data and regenerate products ([#762](https://github.com/launchdarkly/sdk-meta/issues/762)) ([249985e](https://github.com/launchdarkly/sdk-meta/commit/249985e0770ebf6eb60840322e70847374140bd6))
+
+## [0.6.13](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.12...api-js/v0.6.13) (2026-11-12)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#727](https://github.com/launchdarkly/sdk-meta/issues/727)) ([227107f](https://github.com/launchdarkly/sdk-meta/commit/227107f899ceef7262dae85742c0e72cb2a37f91))
+* **metadata:** ingest new data and regenerate products ([#731](https://github.com/launchdarkly/sdk-meta/issues/731)) ([004145e](https://github.com/launchdarkly/sdk-meta/commit/004145e61c6ddf6cc4bd93f848a25785864c0ce4))
+* **metadata:** ingest new data and regenerate products ([#733](https://github.com/launchdarkly/sdk-meta/issues/733)) ([b0d879f](https://github.com/launchdarkly/sdk-meta/commit/b0d879fb7be91974f76ab883079b322ce776d2d0))
+* **metadata:** ingest new data and regenerate products ([#734](https://github.com/launchdarkly/sdk-meta/issues/734)) ([ad2b428](https://github.com/launchdarkly/sdk-meta/commit/ad2b428694336f12b77f99d3119e9c004a15ee28))
+
+## [0.6.12](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.11...api-js/v0.6.12) (2026-11-04)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#712](https://github.com/launchdarkly/sdk-meta/issues/712)) ([961ce00](https://github.com/launchdarkly/sdk-meta/commit/961ce00a90ee7e16c5c1e2fee8c52ea4e5f5e796))
+* **metadata:** ingest new data and regenerate products ([#721](https://github.com/launchdarkly/sdk-meta/issues/721)) ([17d99cb](https://github.com/launchdarkly/sdk-meta/commit/17d99cb7c75a6be98769c52c928d54e26aaf8e57))
+* **metadata:** ingest new data and regenerate products ([#722](https://github.com/launchdarkly/sdk-meta/issues/722)) ([2f542df](https://github.com/launchdarkly/sdk-meta/commit/2f542df16fbae82d091e3bb2f29caa61d07fcfb9))
+
+## [0.6.11](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.10...api-js/v0.6.11) (2026-10-28)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#704](https://github.com/launchdarkly/sdk-meta/issues/704)) ([6d633b7](https://github.com/launchdarkly/sdk-meta/commit/6d633b7c506b225503df81d7f4a2329bd68e5781))
+
+## [0.6.10](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.9...api-js/v0.6.10) (2026-10-26)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#702](https://github.com/launchdarkly/sdk-meta/issues/702)) ([2b85c9d](https://github.com/launchdarkly/sdk-meta/commit/2b85c9d262deda6fb8b308fb0af19a3eefa7ea4d))
+
+## [0.6.9](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.8...api-js/v0.6.9) (2026-10-22)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#695](https://github.com/launchdarkly/sdk-meta/issues/695)) ([16d3942](https://github.com/launchdarkly/sdk-meta/commit/16d3942209cc14b18983113ce854631c77192692))
+* **metadata:** ingest new data and regenerate products ([#697](https://github.com/launchdarkly/sdk-meta/issues/697)) ([d806005](https://github.com/launchdarkly/sdk-meta/commit/d806005871a6b87c299080d84ff9811da32c38c3))
+* **metadata:** ingest new data and regenerate products ([#699](https://github.com/launchdarkly/sdk-meta/issues/699)) ([d8c97f9](https://github.com/launchdarkly/sdk-meta/commit/d8c97f9642000129e554d0459112ab9ebcd51fc9))
+
+## [0.6.8](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.7...api-js/v0.6.8) (2026-10-14)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#691](https://github.com/launchdarkly/sdk-meta/issues/691)) ([b547fca](https://github.com/launchdarkly/sdk-meta/commit/b547fca9cfb9230eb5fd3d9b4a387aa2d6e98e5b))
+
+## [0.6.7](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.6...api-js/v0.6.7) (2026-10-13)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#688](https://github.com/launchdarkly/sdk-meta/issues/688)) ([c99b5a0](https://github.com/launchdarkly/sdk-meta/commit/c99b5a073cc3f5aaa4a142481f82771a17bb25eb))
+
+## [0.6.6](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.5...api-js/v0.6.6) (2026-09-30)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#659](https://github.com/launchdarkly/sdk-meta/issues/659)) ([35d5222](https://github.com/launchdarkly/sdk-meta/commit/35d5222d11920abe3da2aa00a2c09f7e2ba11b9c))
+* **metadata:** ingest new data and regenerate products ([#661](https://github.com/launchdarkly/sdk-meta/issues/661)) ([6c1ba7d](https://github.com/launchdarkly/sdk-meta/commit/6c1ba7d07e4b07a7b83ebbf8d43bb21abd1817a9))
+
+## [0.6.5](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.4...api-js/v0.6.5) (2026-09-25)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#654](https://github.com/launchdarkly/sdk-meta/issues/654)) ([97a6e49](https://github.com/launchdarkly/sdk-meta/commit/97a6e4961c1da9a4f2e166ec61158f759f57d023))
+
+## [0.6.4](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.3...api-js/v0.6.4) (2026-09-21)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#640](https://github.com/launchdarkly/sdk-meta/issues/640)) ([bf30d8a](https://github.com/launchdarkly/sdk-meta/commit/bf30d8a422069733c66e88acc56d88625c66115f))
+* **metadata:** ingest new data and regenerate products ([#648](https://github.com/launchdarkly/sdk-meta/issues/648)) ([0fb8a69](https://github.com/launchdarkly/sdk-meta/commit/0fb8a69f3e14a630219de8b2f88dde7f4dbfe6b2))
+
+## [0.6.3](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.2...api-js/v0.6.3) (2026-09-14)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#636](https://github.com/launchdarkly/sdk-meta/issues/636)) ([e87afba](https://github.com/launchdarkly/sdk-meta/commit/e87afba3dd678ec376f7c83f6f4f09c0c4ce2d7c))
+
+## [0.6.2](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.1...api-js/v0.6.2) (2026-09-10)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#632](https://github.com/launchdarkly/sdk-meta/issues/632)) ([e6a1836](https://github.com/launchdarkly/sdk-meta/commit/e6a1836869104d64735cca43a3a1f874991f72a5))
+
+## [0.6.1](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.0...api-js/v0.6.1) (2026-09-09)
+
+
+### Bug Fixes
+
+* Assert the AI type family and cover the type vocabulary ([#625](https://github.com/launchdarkly/sdk-meta/issues/625)) ([f467e52](https://github.com/launchdarkly/sdk-meta/commit/f467e520de14a2590b64c07037e6f92427b759a1))
+* **metadata:** ingest new data and regenerate products ([#622](https://github.com/launchdarkly/sdk-meta/issues/622)) ([3674c66](https://github.com/launchdarkly/sdk-meta/commit/3674c6684733c7740dd44b0c6ef10e87df100512))
+* **metadata:** ingest new data and regenerate products ([#624](https://github.com/launchdarkly/sdk-meta/issues/624)) ([9e6a1d7](https://github.com/launchdarkly/sdk-meta/commit/9e6a1d70b764bff0ee3e9e20bb1a402e61333e94))
+
+## [0.6.0](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.5.0...api-js/v0.6.0) (2026-09-04)
+
+
+### Features
+
+* Add ai-provider SDK type ([#614](https://github.com/launchdarkly/sdk-meta/issues/614)) ([d5235cc](https://github.com/launchdarkly/sdk-meta/commit/d5235cc4544733120d7467f5a816cabba88c68e9))
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#615](https://github.com/launchdarkly/sdk-meta/issues/615)) ([fe09c1f](https://github.com/launchdarkly/sdk-meta/commit/fe09c1f9ce939c262cc2b99e448ecdc96f65398a))
+* **metadata:** ingest new data and regenerate products ([#620](https://github.com/launchdarkly/sdk-meta/issues/620)) ([890b671](https://github.com/launchdarkly/sdk-meta/commit/890b67130df78dd1fa5fc94842e81867ab68a7e6))
+
+## [0.5.0](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.4.0...api-js/v0.5.0) (2026-09-02)
+
+
+### Features
+
+* Add AI SDK identifier registry and ID-returning lookups ([#607](https://github.com/launchdarkly/sdk-meta/issues/607)) ([d038dc1](https://github.com/launchdarkly/sdk-meta/commit/d038dc18765ce331bca3477ef23dd65cda10eac3))
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#606](https://github.com/launchdarkly/sdk-meta/issues/606)) ([5fb82cb](https://github.com/launchdarkly/sdk-meta/commit/5fb82cb6cd472247e6225e9967c0bab296a2bfab))
+
+## [0.4.0](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.33...api-js/v0.4.0) (2026-08-27)
+
+
+### Features
+
+* **products:** add AI SDK entries to names and types registries ([#605](https://github.com/launchdarkly/sdk-meta/issues/605)) ([762430e](https://github.com/launchdarkly/sdk-meta/commit/762430eee18fea2f58fc728509ee992c6c5fff86))
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#598](https://github.com/launchdarkly/sdk-meta/issues/598)) ([6039666](https://github.com/launchdarkly/sdk-meta/commit/60396666e8981d17a7ebab03205df48a390e7b36))
+* **metadata:** ingest new data and regenerate products ([#603](https://github.com/launchdarkly/sdk-meta/issues/603)) ([8baa515](https://github.com/launchdarkly/sdk-meta/commit/8baa515ba04eb36402f9a7cd12a1117b40a9e17d))
+
+## [0.3.33](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.32...api-js/v0.3.33) (2026-08-24)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#592](https://github.com/launchdarkly/sdk-meta/issues/592)) ([01b657c](https://github.com/launchdarkly/sdk-meta/commit/01b657cf88ad638db07d18a2c24f783e5f66357c))
+
+## [0.3.32](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.31...api-js/v0.3.32) (2026-08-19)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#555](https://github.com/launchdarkly/sdk-meta/issues/555)) ([e2cce81](https://github.com/launchdarkly/sdk-meta/commit/e2cce81632da1db70be2605df5ca56f471d65fa0))
+* **metadata:** ingest new data and regenerate products ([#577](https://github.com/launchdarkly/sdk-meta/issues/577)) ([03b3f02](https://github.com/launchdarkly/sdk-meta/commit/03b3f0271563108aeed4217df94b19cd9cdb83cb))
+* **metadata:** ingest new data and regenerate products ([#578](https://github.com/launchdarkly/sdk-meta/issues/578)) ([c8d30fa](https://github.com/launchdarkly/sdk-meta/commit/c8d30fae55d67fe94954382f01b14a1e61c93b10))
+
+## [0.3.31](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.30...api-js/v0.3.31) (2026-08-05)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#552](https://github.com/launchdarkly/sdk-meta/issues/552)) ([2d6af37](https://github.com/launchdarkly/sdk-meta/commit/2d6af3701a459117c7960300c5c4b928a7258089))
+
+## [0.3.30](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.29...api-js/v0.3.30) (2026-07-31)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#547](https://github.com/launchdarkly/sdk-meta/issues/547)) ([f4cce65](https://github.com/launchdarkly/sdk-meta/commit/f4cce65eb822a9a2f9c592272e84ad136fd8ec83))
+
+## [0.3.29](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.28...api-js/v0.3.29) (2026-07-27)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#544](https://github.com/launchdarkly/sdk-meta/issues/544)) ([b615633](https://github.com/launchdarkly/sdk-meta/commit/b615633cf26e79cd3e1915c635fb1f3972cb2f72))
+* **metadata:** ingest new data and regenerate products ([#546](https://github.com/launchdarkly/sdk-meta/issues/546)) ([9c0ee88](https://github.com/launchdarkly/sdk-meta/commit/9c0ee88d8cdc466ef0f7ec0af1cbc053fc76fc00))
+
+## [0.3.28](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.27...api-js/v0.3.28) (2026-07-10)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#540](https://github.com/launchdarkly/sdk-meta/issues/540)) ([9f5df3c](https://github.com/launchdarkly/sdk-meta/commit/9f5df3c54246df6095f524a7056c321fda663c64))
+
+## [0.3.27](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.26...api-js/v0.3.27) (2026-07-08)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#537](https://github.com/launchdarkly/sdk-meta/issues/537)) ([452ac9e](https://github.com/launchdarkly/sdk-meta/commit/452ac9ea800cf7e4db7121f9e1c06515bfacf0bb))
+
+## [0.3.26](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.25...api-js/v0.3.26) (2026-07-06)
+
+
+### Bug Fixes
+
+* **metadata:** ingest new data and regenerate products ([#534](https://github.com/launchdarkly/sdk-meta/issues/534)) ([ffed340](https://github.com/launchdarkly/sdk-meta/commit/ffed34065ecd5d5b980a40570f13f41cbf7ce5bc))
+
 ## [0.3.25](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.3.24...api-js/v0.3.25) (2026-06-30)
 
 

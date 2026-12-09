@@ -1,5 +1,216 @@
 # Changelog
 
+## [0.35.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.34.0...snippets/v0.35.0) (2026-12-04)
+
+
+### Features
+
+* **snippets:** Add Apex bridge streaming, scoping, and Relay Proxy snippets ([#771](https://github.com/launchdarkly/sdk-meta/issues/771)) ([91f6b0d](https://github.com/launchdarkly/sdk-meta/commit/91f6b0dbb915df991be54e1366c4d5c45b12c59b))
+
+## [0.34.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.33.0...snippets/v0.34.0) (2026-12-03)
+
+
+### Features
+
+* **snippets:** add flag override snippets for the Java SDK ([#718](https://github.com/launchdarkly/sdk-meta/issues/718)) ([8908d93](https://github.com/launchdarkly/sdk-meta/commit/8908d936c5c98b736fcab119ba982a11739d6f5a))
+
+## [0.33.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.32.1...snippets/v0.33.0) (2026-12-03)
+
+
+### Features
+
+* **snippets:** Add eventUrlTransformer snippets for the JavaScript SDK ([#767](https://github.com/launchdarkly/sdk-meta/issues/767)) ([2f2fd71](https://github.com/launchdarkly/sdk-meta/commit/2f2fd71b032305364cfcde019f1a931274f76dc3))
+
+
+### Bug Fixes
+
+* **snippets:** replace removed trackBedrockConverseMetrics in the Node AI Bedrock snippet ([#752](https://github.com/launchdarkly/sdk-meta/issues/752)) ([316b1ff](https://github.com/launchdarkly/sdk-meta/commit/316b1ff2c409ad362f1db631ac781d0a2ecb2c28))
+* **snippets:** use Go 1.26 for the Go validator ([#765](https://github.com/launchdarkly/sdk-meta/issues/765)) ([146049a](https://github.com/launchdarkly/sdk-meta/commit/146049aea11692995e257d6d0e20e4fc89f780fc))
+
+## [0.32.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.32.0...snippets/v0.32.1) (2026-11-18)
+
+
+### Bug Fixes
+
+* **snippets:** merge the identical Node AI get-summary snippets ([#738](https://github.com/launchdarkly/sdk-meta/issues/738)) ([c6989b1](https://github.com/launchdarkly/sdk-meta/commit/c6989b1aaf93386b432b98a9e6b134bf019c8515))
+
+## [0.32.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.31.0...snippets/v0.32.0) (2026-11-12)
+
+
+### Features
+
+* **snippets:** add flag override snippets for the Python SDK ([#719](https://github.com/launchdarkly/sdk-meta/issues/719)) ([59aba1a](https://github.com/launchdarkly/sdk-meta/commit/59aba1a1ee95ee6ff0313864822d9ce38c6f44e7))
+* **snippets:** add flag override snippets for the Ruby SDK ([#720](https://github.com/launchdarkly/sdk-meta/issues/720)) ([92532b0](https://github.com/launchdarkly/sdk-meta/commit/92532b0eea4dd94c8d3bc7a23d6333f911f37145))
+* **snippets:** Add Go data saving mode snippets for the Amazon S3 data initializer ([#729](https://github.com/launchdarkly/sdk-meta/issues/729)) ([f1e5bb8](https://github.com/launchdarkly/sdk-meta/commit/f1e5bb8fb0148146e1e6cb30ea0a3bec84536a23))
+
+
+### Bug Fixes
+
+* **snippets:** replace removed Node AI SDK tracker methods in aimetrics snippets ([#732](https://github.com/launchdarkly/sdk-meta/issues/732)) ([ba7b5e5](https://github.com/launchdarkly/sdk-meta/commit/ba7b5e5e96fa07bc04ea1eb71d976624fcf8a062))
+
+## [0.31.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.30.1...snippets/v0.31.0) (2026-11-04)
+
+
+### Features
+
+* **snippets:** add flag override snippets for the Go SDK ([#715](https://github.com/launchdarkly/sdk-meta/issues/715)) ([c58ab7e](https://github.com/launchdarkly/sdk-meta/commit/c58ab7e157b0b12cfffa43293b39b059e9d12112))
+* **snippets:** add flag override snippets for the Node.js (server-side) SDK ([#716](https://github.com/launchdarkly/sdk-meta/issues/716)) ([f4887ca](https://github.com/launchdarkly/sdk-meta/commit/f4887ca3fca547c714c297beaf8ba0cbfd00a237))
+* **snippets:** add shared flag override file examples ([#714](https://github.com/launchdarkly/sdk-meta/issues/714)) ([d692d5e](https://github.com/launchdarkly/sdk-meta/commit/d692d5ea3234e8d2ba019ac3373679c314180dc6))
+
+## [0.30.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.30.0...snippets/v0.30.1) (2026-10-28)
+
+
+### Bug Fixes
+
+* **snippets:** correct Go observability plugin minimum SDK version ([#708](https://github.com/launchdarkly/sdk-meta/issues/708)) ([30a2e67](https://github.com/launchdarkly/sdk-meta/commit/30a2e6785502ed384a6eba396a587a4e68830efe))
+
+## [0.30.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.29.0...snippets/v0.30.0) (2026-10-22)
+
+
+### Features
+
+* **snippets:** add sdk-info observability variants for react, js, and vue ([#700](https://github.com/launchdarkly/sdk-meta/issues/700)) ([83b28c9](https://github.com/launchdarkly/sdk-meta/commit/83b28c917df9a5a08cba3aa60e2a12b08a9f9aeb))
+
+## [0.29.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.28.0...snippets/v0.29.0) (2026-10-14)
+
+
+### Features
+
+* Add PHP web proxy snippets ([#692](https://github.com/launchdarkly/sdk-meta/issues/692)) ([cbdd7a8](https://github.com/launchdarkly/sdk-meta/commit/cbdd7a8a99835f59fab5573db666eb686a62e8fb))
+
+## [0.28.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.27.3...snippets/v0.28.0) (2026-10-08)
+
+
+### Features
+
+* **snippets:** float validator SDK pins on their major version ([#671](https://github.com/launchdarkly/sdk-meta/issues/671)) ([ab71184](https://github.com/launchdarkly/sdk-meta/commit/ab7118429f046be6fc151543359f4338f6f1a051))
+
+
+### Bug Fixes
+
+* **snippets:** use the result-based identify in the iOS Swift identify example ([#678](https://github.com/launchdarkly/sdk-meta/issues/678)) ([3352b92](https://github.com/launchdarkly/sdk-meta/commit/3352b9212d33342ae69007db071a25309d8ff5b8))
+
+## [0.27.3](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.27.2...snippets/v0.27.3) (2026-10-05)
+
+
+### Bug Fixes
+
+* **snippets:** migrate js-client-sdk observability snippets to v4 SDK ([#672](https://github.com/launchdarkly/sdk-meta/issues/672)) ([74fd00a](https://github.com/launchdarkly/sdk-meta/commit/74fd00ab34137f58c46d3063ab889a97c2ab129e))
+
+## [0.27.2](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.27.1...snippets/v0.27.2) (2026-09-25)
+
+
+### Bug Fixes
+
+* **snippets:** adding openfeature cloudflare server snippets ([#651](https://github.com/launchdarkly/sdk-meta/issues/651)) ([cfd6779](https://github.com/launchdarkly/sdk-meta/commit/cfd6779c89c6f823b3cbada6440002911ad5299c))
+* Update Go AI SDK docs snippets to the current API ([#649](https://github.com/launchdarkly/sdk-meta/issues/649)) ([3a846de](https://github.com/launchdarkly/sdk-meta/commit/3a846de34640cb28b2b60275af659f7900acbd46))
+
+## [0.27.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.27.0...snippets/v0.27.1) (2026-09-21)
+
+
+### Bug Fixes
+
+* **snippets:** define the exporter the OTel collector traces pipeline uses ([#652](https://github.com/launchdarkly/sdk-meta/issues/652)) ([6fd3d73](https://github.com/launchdarkly/sdk-meta/commit/6fd3d73982c0eb1779c8faba992c854cb5085940))
+
+## [0.27.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.26.1...snippets/v0.27.0) (2026-09-21)
+
+
+### Features
+
+* **snippets:** Add Rust and C++ FDv2 snippets ([#650](https://github.com/launchdarkly/sdk-meta/issues/650)) ([931c9fe](https://github.com/launchdarkly/sdk-meta/commit/931c9fe83a2c0e9e3558c072dd580064e628e6a1))
+
+
+### Bug Fixes
+
+* Point Go AI Configs snippets at go-server-sdk-ai ([#631](https://github.com/launchdarkly/sdk-meta/issues/631)) ([0fd6fba](https://github.com/launchdarkly/sdk-meta/commit/0fd6fbac1c57639cc297bb887422359d5016bdc6))
+* **snippets:** repair android validator SDK version rewrite ([#645](https://github.com/launchdarkly/sdk-meta/issues/645)) ([4a44fe4](https://github.com/launchdarkly/sdk-meta/commit/4a44fe4626a50fc983af08c1792e04cd479f5d7b))
+
+## [0.26.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.26.0...snippets/v0.26.1) (2026-09-09)
+
+
+### Bug Fixes
+
+* **snippets:** Import JS SDK types from each SDK's own package ([#626](https://github.com/launchdarkly/sdk-meta/issues/626)) ([18a3b33](https://github.com/launchdarkly/sdk-meta/commit/18a3b334591510721798aaaaad391bd48db85822))
+* **snippets:** Tidy up the async docs snippets ([#621](https://github.com/launchdarkly/sdk-meta/issues/621)) ([5830060](https://github.com/launchdarkly/sdk-meta/commit/58300607a4214c2aecc05012403d478cae1f7f04))
+* **snippets:** unbreak erlang and haskell validator image builds ([#629](https://github.com/launchdarkly/sdk-meta/issues/629)) ([eea593f](https://github.com/launchdarkly/sdk-meta/commit/eea593f6f922778e81c95dd62d9f6b5de8a58b12))
+
+## [0.26.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.25.0...snippets/v0.26.0) (2026-09-04)
+
+
+### Features
+
+* Add async docs snippets for the Python server SDK ([#617](https://github.com/launchdarkly/sdk-meta/issues/617)) ([4a028b0](https://github.com/launchdarkly/sdk-meta/commit/4a028b0e01f700c4d5ce5bd4d7f0532018544cef))
+
+
+### Bug Fixes
+
+* Exclude highlight.run from the npm and pnpm release-age cooldown ([#619](https://github.com/launchdarkly/sdk-meta/issues/619)) ([0f18ea7](https://github.com/launchdarkly/sdk-meta/commit/0f18ea789f6fcbda6278c03b4ba42d4be48a8a31))
+* **snippets:** updates code snippets to match docs update ([#618](https://github.com/launchdarkly/sdk-meta/issues/618)) ([43a8991](https://github.com/launchdarkly/sdk-meta/commit/43a8991829938a61fb7ddeeeee957557e0d479b5))
+
+## [0.25.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.24.1...snippets/v0.25.0) (2026-08-27)
+
+
+### Features
+
+* **snippets:** add per-hook evaluation exposure dedupe snippets ([#557](https://github.com/launchdarkly/sdk-meta/issues/557)) ([3513fb2](https://github.com/launchdarkly/sdk-meta/commit/3513fb221eac26e10c0c3c7a3c08e823b2eb5dd1))
+* **snippets:** add sdk-info install/init snippets for the 16 SDKs the app's setup flow lacks ([#604](https://github.com/launchdarkly/sdk-meta/issues/604)) ([6e9155d](https://github.com/launchdarkly/sdk-meta/commit/6e9155d2173844805290d38308426ea778a80194))
+
+## [0.24.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.24.0...snippets/v0.24.1) (2026-08-24)
+
+
+### Bug Fixes
+
+* **snippets:** use withReasons in js-client-sdk v4 evaluation reasons snippet ([#579](https://github.com/launchdarkly/sdk-meta/issues/579)) ([ca6de52](https://github.com/launchdarkly/sdk-meta/commit/ca6de52b9ede314560247e03183f81d7ec44a4fd))
+
+## [0.24.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.23.0...snippets/v0.24.0) (2026-08-21)
+
+
+### Features
+
+* **snippets:** Add web proxy snippets for the C++ client SDK 3.11+ ([#588](https://github.com/launchdarkly/sdk-meta/issues/588)) ([cabba80](https://github.com/launchdarkly/sdk-meta/commit/cabba80b4323cd1cec8a3c70f74cae8fc459c87c))
+
+## [0.23.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.22.1...snippets/v0.23.0) (2026-08-20)
+
+
+### Features
+
+* **snippets:** add sdk-info init-env variants for env-var-based initialization ([#589](https://github.com/launchdarkly/sdk-meta/issues/589)) ([3838fbf](https://github.com/launchdarkly/sdk-meta/commit/3838fbf9c7aab05ff5f1ba132e37dd7fface554f))
+
+## [0.22.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.22.0...snippets/v0.22.1) (2026-08-13)
+
+
+### Bug Fixes
+
+* **snippets:** Remove polling initializer recommendation from relay proxy fallback ([#573](https://github.com/launchdarkly/sdk-meta/issues/573)) ([96c9c7e](https://github.com/launchdarkly/sdk-meta/commit/96c9c7e549ce8f328feb0c995ee43a1d8c0e44bb))
+
+## [0.22.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.21.3...snippets/v0.22.0) (2026-08-12)
+
+
+### Features
+
+* **snippets:** Add C++ server-side DynamoDB and Big Segments snippets ([#558](https://github.com/launchdarkly/sdk-meta/issues/558)) ([89b387b](https://github.com/launchdarkly/sdk-meta/commit/89b387b36c15a551c7dd86f98e7de8f9d872f8a4))
+
+## [0.21.3](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.21.2...snippets/v0.21.3) (2026-08-05)
+
+
+### Bug Fixes
+
+* **snippets:** add node-client-sdk v4 snippets ([#553](https://github.com/launchdarkly/sdk-meta/issues/553)) ([593c013](https://github.com/launchdarkly/sdk-meta/commit/593c013a8c50776003289edcf766bae85e38a83b))
+
+## [0.21.2](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.21.1...snippets/v0.21.2) (2026-07-31)
+
+
+### Bug Fixes
+
+* **snippets:** bump validator Go and Node toolchains ([#550](https://github.com/launchdarkly/sdk-meta/issues/550)) ([1c4274a](https://github.com/launchdarkly/sdk-meta/commit/1c4274aaf9a7d82c1357b8a28750a75dc23353c4))
+
+## [0.21.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.21.0...snippets/v0.21.1) (2026-07-10)
+
+
+### Bug Fixes
+
+* segment key in file-data example (includes → included) ([e78e44f](https://github.com/launchdarkly/sdk-meta/commit/e78e44fe6b2dac3d717b61ef6b30679ab8f74fae))
+
 ## [0.21.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.20.0...snippets/v0.21.0) (2026-07-06)
 
 

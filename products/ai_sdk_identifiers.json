@@ -1,0 +1,314 @@
+{
+  "dotnet-server-sdk-ai": [
+    {
+      "language": "c#",
+      "name": "LaunchDarkly.ServerSdk.Ai"
+    }
+  ],
+  "go-ai-bedrock-agents": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/bedrockagents"
+    }
+  ],
+  "go-ai-bedrock-messages": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/bedrockmessages"
+    }
+  ],
+  "go-ai-claude-agents": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/claudeagents"
+    }
+  ],
+  "go-ai-claude-messages": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/claudemessages"
+    }
+  ],
+  "go-ai-langchain-agents": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/langchainagents"
+    }
+  ],
+  "go-ai-langchain-messages": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/langchainmessages"
+    }
+  ],
+  "go-ai-openai-agents": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/openaiagents"
+    }
+  ],
+  "go-ai-openai-messages": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/openaimessages"
+    }
+  ],
+  "go-ai-server": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/aiserver"
+    }
+  ],
+  "go-server-sdk-ai": [
+    {
+      "language": "go",
+      "name": "go-server-sdk-ai"
+    },
+    {
+      "language": "go",
+      "name": "go-server-sdk/ldai"
+    }
+  ],
+  "java-server-sdk-ai": [
+    {
+      "language": "java",
+      "name": "launchdarkly-java-server-sdk-ai"
+    }
+  ],
+  "js-ai-claude-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-claude-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-claude-agents"
+    }
+  ],
+  "js-ai-claude-messages": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-claude-messages"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-claude-messages"
+    }
+  ],
+  "js-ai-langchain-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-langchain-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-langchain-agents"
+    }
+  ],
+  "js-ai-langchain-messages": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-langchain-messages"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-langchain-messages"
+    }
+  ],
+  "js-ai-litellm-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-litellm-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-litellm-agents"
+    }
+  ],
+  "js-ai-litellm-messages": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-litellm-messages"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-litellm-messages"
+    }
+  ],
+  "js-ai-node": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-node"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-node"
+    }
+  ],
+  "js-ai-openai-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-openai-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-openai-agents"
+    }
+  ],
+  "js-ai-openai-messages": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-openai-messages"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-openai-messages"
+    }
+  ],
+  "js-ai-server": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-server"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-server"
+    }
+  ],
+  "js-ai-typesafe": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-typesafe"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-typesafe"
+    }
+  ],
+  "js-ai-vercel-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-vercel-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-vercel-agents"
+    }
+  ],
+  "js-ai-vercel-messages": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-vercel-messages"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-vercel-messages"
+    }
+  ],
+  "python-ai": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-python"
+    }
+  ],
+  "python-ai-claude-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-claude-agents"
+    }
+  ],
+  "python-ai-claude-messages": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-claude-messages"
+    }
+  ],
+  "python-ai-langchain-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-langchain-agents"
+    }
+  ],
+  "python-ai-langchain-messages": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-langchain-messages"
+    }
+  ],
+  "python-ai-litellm-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-litellm-agents"
+    }
+  ],
+  "python-ai-litellm-messages": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-litellm-messages"
+    }
+  ],
+  "python-ai-openai-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-openai-agents"
+    }
+  ],
+  "python-ai-openai-messages": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-openai-messages"
+    }
+  ],
+  "python-ai-opencode-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-opencode-agents"
+    }
+  ],
+  "python-ai-server": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-server"
+    }
+  ],
+  "python-ai-typesafe": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-typesafe"
+    }
+  ],
+  "python-ai-vercel-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-vercel-agents"
+    }
+  ],
+  "python-ai-vercel-messages": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-vercel-messages"
+    }
+  ],
+  "python-server-sdk-ai": [
+    {
+      "language": "python",
+      "name": "launchdarkly-server-sdk-ai"
+    }
+  ],
+  "ruby-server-sdk-ai": [
+    {
+      "language": "ruby",
+      "name": "launchdarkly-server-sdk-ai"
+    }
+  ],
+  "server-ai": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/server-sdk-ai"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/server-sdk-ai"
+    }
+  ]
+}

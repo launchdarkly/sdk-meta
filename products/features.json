@@ -371,6 +371,11 @@
       "deprecated": null,
       "introduced": "1.1",
       "removed": null
+    },
+    "webProxy": {
+      "deprecated": null,
+      "introduced": "3.11",
+      "removed": null
     }
   },
   "cpp-server-sdk": {
@@ -384,6 +389,11 @@
       "introduced": "3.0",
       "removed": null
     },
+    "bigSegments": {
+      "deprecated": null,
+      "introduced": "3.13",
+      "removed": null
+    },
     "contexts": {
       "deprecated": null,
       "introduced": "3.0",
@@ -394,10 +404,15 @@
       "introduced": "2.4",
       "removed": null
     },
+    "fdv2": {
+      "deprecated": null,
+      "introduced": "3.12",
+      "removed": null
+    },
     "fileDataSource": {
       "deprecated": null,
       "introduced": "2.6",
-      "removed": null
+      "removed": "3.0"
     },
     "hooks": {
       "deprecated": null,
@@ -434,6 +449,11 @@
       "introduced": "1.2",
       "removed": null
     },
+    "storingDataDynamodb": {
+      "deprecated": null,
+      "introduced": "3.13",
+      "removed": null
+    },
     "storingDataRedis": {
       "deprecated": null,
       "introduced": "1.2",
@@ -442,7 +462,7 @@
     "testDataSource": {
       "deprecated": null,
       "introduced": "2.6",
-      "removed": null
+      "removed": "3.0"
     },
     "track": {
       "deprecated": null,
@@ -571,6 +591,33 @@
     "webProxy": {
       "deprecated": null,
       "introduced": "3.2",
+      "removed": null
+    }
+  },
+  "dotnet-server-sdk-ai": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.11",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.12",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.11",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
       "removed": null
     }
   },
@@ -766,6 +813,11 @@
       "introduced": "1.0",
       "removed": null
     },
+    "fdv2": {
+      "deprecated": null,
+      "introduced": "4.20",
+      "removed": null
+    },
     "flagChanges": {
       "deprecated": null,
       "introduced": "1.0",
@@ -817,6 +869,129 @@
       "removed": null
     }
   },
+  "go-ai-bedrock-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-bedrock-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-claude-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-claude-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-langchain-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-langchain-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-openai-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-openai-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "go-ai-server": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
   "go-server-sdk": {
     "allFlags": {
       "deprecated": null,
@@ -861,6 +1036,11 @@
     "flagChanges": {
       "deprecated": null,
       "introduced": "5.0",
+      "removed": null
+    },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "7.18",
       "removed": null
     },
     "hooks": {
@@ -961,6 +1141,33 @@
     "webProxy": {
       "deprecated": null,
       "introduced": "2.0",
+      "removed": null
+    }
+  },
+  "go-server-sdk-ai": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.10",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.10",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.8",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
       "removed": null
     }
   },
@@ -1092,6 +1299,11 @@
       "introduced": "5.5",
       "removed": null
     },
+    "fdv2": {
+      "deprecated": null,
+      "introduced": "7.11",
+      "removed": null
+    },
     "fileDataSource": {
       "deprecated": null,
       "introduced": "4.5",
@@ -1100,6 +1312,11 @@
     "flagChanges": {
       "deprecated": null,
       "introduced": "5.0",
+      "removed": null
+    },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "7.20",
       "removed": null
     },
     "hooks": {
@@ -1180,6 +1397,214 @@
     "webProxy": {
       "deprecated": null,
       "introduced": "1.0",
+      "removed": null
+    }
+  },
+  "java-server-sdk-ai": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.2",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.2",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.2",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.2",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.2",
+      "removed": null
+    }
+  },
+  "js-ai-claude-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-claude-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-langchain-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-langchain-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-litellm-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-litellm-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-node": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-openai-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-openai-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-server": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-typesafe": {
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-vercel-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-vercel-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
       "removed": null
     }
   },
@@ -1276,14 +1701,54 @@
       "introduced": "3.0",
       "removed": null
     },
+    "eventCompression": {
+      "deprecated": null,
+      "introduced": "4.0",
+      "removed": null
+    },
     "experimentation": {
       "deprecated": null,
       "introduced": "1.1",
       "removed": null
     },
+    "fdv2": {
+      "deprecated": null,
+      "introduced": "4.0",
+      "removed": null
+    },
     "flagChanges": {
       "deprecated": null,
       "introduced": "1.0",
+      "removed": null
+    },
+    "hooks": {
+      "deprecated": null,
+      "introduced": "3.4",
+      "removed": null
+    },
+    "inlineContextCustomEvents": {
+      "deprecated": null,
+      "introduced": "3.4",
+      "removed": null
+    },
+    "offlineMode": {
+      "deprecated": null,
+      "introduced": "4.0",
+      "removed": null
+    },
+    "perContextSummaryEvents": {
+      "deprecated": null,
+      "introduced": "3.4",
+      "removed": null
+    },
+    "pluginSupport": {
+      "deprecated": null,
+      "introduced": "3.4",
+      "removed": null
+    },
+    "pollingResponseCompression": {
+      "deprecated": null,
+      "introduced": "4.0",
       "removed": null
     },
     "privateAttrs": {
@@ -1356,6 +1821,11 @@
     "flagChanges": {
       "deprecated": null,
       "introduced": "1.0",
+      "removed": null
+    },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "9.15",
       "removed": null
     },
     "hooks": {
@@ -1546,6 +2016,199 @@
       "removed": null
     }
   },
+  "python-ai": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-claude-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-claude-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-langchain-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-langchain-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-litellm-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-litellm-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-openai-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-openai-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-opencode-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-server": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-typesafe": {
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-vercel-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-vercel-messages": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
   "python-server-sdk": {
     "allFlags": {
       "deprecated": null,
@@ -1590,6 +2253,11 @@
     "flagChanges": {
       "deprecated": null,
       "introduced": "9.1",
+      "removed": null
+    },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "9.21",
       "removed": null
     },
     "hooks": {
@@ -1695,6 +2363,33 @@
     "webProxy": {
       "deprecated": null,
       "introduced": "2.0",
+      "removed": null
+    }
+  },
+  "python-server-sdk-ai": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.10",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.13",
+      "removed": null
+    },
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiJudgeConfig": {
+      "deprecated": null,
+      "introduced": "0.11",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
       "removed": null
     }
   },
@@ -1980,6 +2675,11 @@
       "introduced": "2.0",
       "removed": null
     },
+    "flagOverrides": {
+      "deprecated": null,
+      "introduced": "8.20",
+      "removed": null
+    },
     "hooks": {
       "deprecated": null,
       "introduced": "8.4",
@@ -2076,6 +2776,18 @@
       "removed": null
     }
   },
+  "ruby-server-sdk-ai": {
+    "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
   "rust-server-sdk": {
     "allFlags": {
       "deprecated": null,
@@ -2100,6 +2812,11 @@
     "experimentation": {
       "deprecated": null,
       "introduced": "1.0",
+      "removed": null
+    },
+    "fdv2": {
+      "deprecated": null,
+      "introduced": "3.3",
       "removed": null
     },
     "inlineContextCustomEvents": {
@@ -2152,6 +2869,11 @@
       "introduced": "1.0",
       "removed": null
     },
+    "testDataSource": {
+      "deprecated": null,
+      "introduced": "3.0",
+      "removed": null
+    },
     "track": {
       "deprecated": null,
       "introduced": "1.0",
@@ -2169,6 +2891,11 @@
       "introduced": "0.11",
       "removed": null
     },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.17",
+      "removed": null
+    },
     "aiCompletionConfig": {
       "deprecated": null,
       "introduced": "0.1",
@@ -2180,21 +2907,6 @@
       "removed": null
     },
     "aiTrackMetrics": {
-      "deprecated": null,
-      "introduced": "0.1",
-      "removed": null
-    },
-    "contexts": {
-      "deprecated": null,
-      "introduced": "0.1",
-      "removed": null
-    },
-    "experimentation": {
-      "deprecated": null,
-      "introduced": "0.1",
-      "removed": null
-    },
-    "privateAttrs": {
       "deprecated": null,
       "introduced": "0.1",
       "removed": null
@@ -2367,6 +3079,11 @@
     "experimentation": {
       "deprecated": null,
       "introduced": "1.0",
+      "removed": null
+    },
+    "fdv2": {
+      "deprecated": null,
+      "introduced": "3.0",
       "removed": null
     },
     "flagChanges": {

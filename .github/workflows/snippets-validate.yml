@@ -1,7 +1,7 @@
 name: Validate snippets
 
 # Runs the per-SDK validators in parallel. Each cell delegates to
-# `launchdarkly/gh-actions/actions/verify-hello-app@v2.0.1`, which is the
+# `launchdarkly/gh-actions/actions/verify-hello-app@verify-hello-app-v2.0.2`, which is the
 # same action the `hello-*` repos use to:
 #   - assume the configured AWS role via OIDC (`vars.AWS_ROLE_ARN_EXAMPLES`)
 #   - fetch the LaunchDarkly Sandbox account credentials from Secrets
@@ -189,14 +189,19 @@ jobs:
           - { sdk: cpp-server-sdk,    runs-on: ubuntu-latest, key-type: server }
           - { sdk: electron-client-sdk, runs-on: ubuntu-latest, key-type: client }
           - { sdk: flutter-client-sdk,  runs-on: ubuntu-latest, key-type: client }
-          - { sdk: haskell-server-sdk,  runs-on: ubuntu-latest, key-type: server }
+          - { sdk: haskell-server-sdk,  runs-on: ubuntu-latest, key-type: server, build-cache: true }
           - { sdk: rust-server-sdk,     runs-on: ubuntu-latest, key-type: server }
 
+          # The (sdk-info) sibling rows below each group-filtered
+          # (sdk-docs) row validate the sdk-info install/init snippets
+          # gonfalon consumes; the group filter on the original rows
+          # would otherwise skip them.
           # Erlang sdk-docs gained bindings via erlang-syntax-only in
           # the multi-check rollout. No LD key needed for the
           # syntax-only scaffold; passing `server` for harness env
           # parity with the existing server-side rows.
           - { sdk: erlang-server-sdk,   runs-on: ubuntu-latest, key-type: server, label: erlang-server-sdk (sdk-docs), group: sdk-docs }
+          - { sdk: erlang-server-sdk,   runs-on: ubuntu-latest, key-type: server, label: erlang-server-sdk (sdk-info), group: sdk-info }
 
           # Apex sdk-docs: the apex validator runs prettier-plugin-apex's
           # apex-anonymous parser over each staged fragment — the same
@@ -204,26 +209,40 @@ jobs:
           # `prettier --check "**/*.cls"` step. Pure offline parse check:
           # no Salesforce scratch org, no LD env.
           - { sdk: apex-server-sdk,     runs-on: ubuntu-latest, key-type: none, label: apex-server-sdk (sdk-docs), group: sdk-docs }
+          - { sdk: apex-server-sdk,     runs-on: ubuntu-latest, key-type: none, label: apex-server-sdk (sdk-info), group: sdk-info }
 
           # Roku sdk-docs: roku-client validator runs the RokuCommunity
           # brighterscript Lexer + Parser on each staged .brs file.
           # No Roku device, no LD env — pure parse check.
           - { sdk: roku-client-sdk,     runs-on: ubuntu-latest, key-type: none, label: roku-client-sdk (sdk-docs), group: sdk-docs }
+          - { sdk: roku-client-sdk,     runs-on: ubuntu-latest, key-type: none, label: roku-client-sdk (sdk-info), group: sdk-info }
 
           # Edge SDKs (config feature-docs): the edge-ts validator runs
           # the TypeScript compiler's transpileModule over each staged
           # fragment — syntax-only, no module resolution or type-check.
           # No edge runtime, no LD env — pure parse check.
           - { sdk: cloudflare-server-sdk,     runs-on: ubuntu-latest, key-type: none, label: cloudflare-server-sdk (sdk-docs), group: sdk-docs }
+          - { sdk: cloudflare-server-sdk,     runs-on: ubuntu-latest, key-type: none, label: cloudflare-server-sdk (sdk-info), group: sdk-info }
           - { sdk: vercel-server-sdk,         runs-on: ubuntu-latest, key-type: none, label: vercel-server-sdk (sdk-docs), group: sdk-docs }
+          - { sdk: vercel-server-sdk,         runs-on: ubuntu-latest, key-type: none, label: vercel-server-sdk (sdk-info), group: sdk-info }
           - { sdk: akamai-server-edgekv-sdk,  runs-on: ubuntu-latest, key-type: none, label: akamai-server-edgekv-sdk (sdk-docs), group: sdk-docs }
+          - { sdk: akamai-server-edgekv-sdk,  runs-on: ubuntu-latest, key-type: none, label: akamai-server-edgekv-sdk (sdk-info), group: sdk-info }
           - { sdk: fastly-server-sdk,         runs-on: ubuntu-latest, key-type: none, label: fastly-server-sdk (sdk-docs), group: sdk-docs }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: actions/setup-go@v5
+      - uses: ./.github/actions/setup-go
         with:
-          go-version: '1.24'
+          cache-dependency-path: snippets/go.sum
+
+      - name: Cache Swift package dependencies (macos only)
+        if: matrix.runs-on == 'macos-latest'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/Library/Caches/org.swift.swiftpm
+          key: swiftpm-${{ runner.os }}-${{ hashFiles('snippets/validators/languages/ios-client/scaffold/project.yml') }}
+          restore-keys: |
+            swiftpm-${{ runner.os }}-
 
       - name: Install iOS toolchain (macos only)
         if: matrix.runs-on == 'macos-latest'
@@ -243,6 +262,22 @@ jobs:
           fi
           sudo gem install xcodeproj --no-document
 
+      # Rows with `build-cache: true` build validator images with buildx
+      # and the GitHub Actions cache, for runtimes whose runner.yaml sets
+      # `build-cache: gha`. `use: false` keeps plain `docker build` on the
+      # local engine for every other validator. The runtime action exposes
+      # ACTIONS_RUNTIME_TOKEN and the cache URLs, which buildx needs.
+      - name: Set up Docker Buildx (build-cache rows only)
+        id: buildx
+        if: matrix.build-cache
+        uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+        with:
+          use: false
+
+      - name: Expose the Actions cache to buildx (build-cache rows only)
+        if: matrix.build-cache
+        uses: crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487 # v4.0.0
+
       - name: Validate
         id: validate
         # SDKs whose only bound snippets are install fragments (e.g.
@@ -260,12 +295,13 @@ jobs:
         # --snippet-skip flags from the env so empty values stay out
         # of the command line.
         if: matrix.key-type != 'none'
-        uses: launchdarkly/gh-actions/actions/verify-hello-app@verify-hello-app-v2.0.1
+        uses: launchdarkly/gh-actions/actions/verify-hello-app@verify-hello-app/v2
         env:
           MATRIX_SDK: ${{ matrix.sdk }}
           MATRIX_SNIPPET: ${{ matrix.snippet }}
           MATRIX_SNIPPET_SKIP: ${{ matrix.snippet_skip }}
           MATRIX_GROUP: ${{ matrix.group }}
+          SNIPPETS_BUILDX_BUILDER: ${{ steps.buildx.outputs.name }}
         with:
           use_server_key: ${{ matrix.key-type == 'server' }}
           use_client_key: ${{ matrix.key-type == 'client' }}
@@ -289,6 +325,7 @@ jobs:
           MATRIX_SNIPPET: ${{ matrix.snippet }}
           MATRIX_SNIPPET_SKIP: ${{ matrix.snippet_skip }}
           MATRIX_GROUP: ${{ matrix.group }}
+          SNIPPETS_BUILDX_BUILDER: ${{ steps.buildx.outputs.name }}
         run: |
           set -o pipefail
           cd snippets
@@ -298,6 +335,25 @@ jobs:
           [ -n "$MATRIX_GROUP" ] && args="$args --group=$MATRIX_GROUP"
           go run ./cmd/snippets validate $args \
             --sdks=./sdks --validators=./validators 2>&1 | tee /tmp/validate.log
+
+      - name: Report resolved SDK versions
+        if: always()
+        env:
+          LABEL: ${{ matrix.label || matrix.sdk }}
+        run: |
+          # The keyed validate step only surfaces output on failure, so
+          # echo the floating SDK families (shared/versions/sdks.env) that
+          # this cell resolved and tested against.
+          [ -f /tmp/validate.log ] || exit 0
+          resolved=$(grep '^resolved ' /tmp/validate.log || true)
+          [ -n "$resolved" ] || exit 0
+          echo "$resolved"
+          {
+            echo "### Resolved SDK versions: ${LABEL}"
+            echo '```'
+            echo "$resolved"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Record result
         if: always()
@@ -336,7 +392,7 @@ jobs:
 
       - name: Upload result
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: result-${{ steps.art.outputs.slug }}
           path: /tmp/result/
@@ -349,7 +405,7 @@ jobs:
     needs: validate
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           path: results
           pattern: result-*

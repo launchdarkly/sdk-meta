@@ -110,7 +110,8 @@
   },
   "python-server-sdk": {
     "userAgents": [
-      "PythonClient"
+      "PythonClient",
+      "PythonAsyncClient"
     ]
   },
   "react-client-sdk": {
@@ -164,8 +165,10 @@
   "swift-client-sdk": {
     "userAgents": [
       "iOS",
+      "iPadOS",
       "macOS",
       "tvOS",
+      "visionOS",
       "watchOS"
     ]
   },

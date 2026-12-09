@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-yarn add launchdarkly-node-client-sdk
+yarn add @launchdarkly/node-client-sdk
 ```

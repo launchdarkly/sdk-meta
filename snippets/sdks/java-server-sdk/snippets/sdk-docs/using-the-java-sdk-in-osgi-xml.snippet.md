@@ -4,7 +4,8 @@ sdk: java-server-sdk
 kind: reference
 lang: xml
 description: "XML in section \"Using the Java SDK in OSGi\""
-# TODO(validate): declarative XML <dependency> block; not executable Java. See _sdk-docs-port-notes.md.
+# TODO(validate): body mixes a Maven <dependency> block and a Gradle string, so it is not well-formed XML.
+# To validate the XML part with the xml runtime, move the Gradle line to a separate snippet.
 ---
 
 ```xml
@@ -12,10 +13,9 @@ description: "XML in section \"Using the Java SDK in OSGi\""
 <dependency>
    <groupId>com.launchdarkly</groupId>
    <artifactId>launchdarkly-java-server-sdk</artifactId>
-   <version>7.0.0</version>
-   <classifier>all</classifier>
+   <version>7.20.0</version>
 </dependency>
 
 <!-- or in Gradle -->
-"com.launchdarkly:launchdarkly-java-server-sdk:7.0.0:all"
+"com.launchdarkly:launchdarkly-java-server-sdk:7.20.0"
 ```

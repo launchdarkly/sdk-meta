@@ -13,10 +13,10 @@ validation:
 
 ```javascript
 const app = createApp(App)
-app.use(LDPlugin, {
+app.use(LDVuePlugin, {
   clientSideID: 'SDK_KEY',
-  deferInitialization: true,
-  options: {
+  context: { kind: 'user', key: 'example-context-key' },
+  ldOptions: {
     plugins: [
       new Observability({
         networkRecording: {

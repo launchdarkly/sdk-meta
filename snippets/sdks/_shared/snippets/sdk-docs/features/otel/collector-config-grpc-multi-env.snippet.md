@@ -3,7 +3,8 @@ id: sdk-docs/features/otel/collector-config-grpc-multi-env
 kind: reference
 lang: yaml
 description: OpenTelemetry collector configuration sending traces to LaunchDarkly over gRPC (multiple environments).
-# TODO(validate): no yaml validator runtime exists yet, and _shared snippets carry no sdk: field for a CI row to select. See _feature-docs-otel-port-notes.md.
+# TODO(validate): no yaml validator runtime exists yet, and _shared snippets carry no sdk: field for a CI row to select.
+# To validate, add a yaml parse harness (or otelcol validate) and CLI support for snippets with no sdk: field.
 ---
 
 ```yaml
@@ -23,8 +24,6 @@ exporters:
     tls:
       insecure: true
   otlp/launchdarkly:
-    endpoint: https://otel.observability.app.launchdarkly.com:4318
-  otlp:
     endpoint: https://otel.observability.app.launchdarkly.com:4317
 
 # The processors specify how the Collector processes the trace data.
@@ -74,13 +73,13 @@ service:
           filter/launchdarkly-spans,
           batch,
         ]
-      exporters: [otlphttp/launchdarkly]
+      exporters: [otlp/launchdarkly]
     metrics:
       receivers: [otlp]
       processors: [resource]
-      exporters: [otlphttp]
+      exporters: [otlp/launchdarkly]
     logs:
       receivers: [otlp]
       processors: [resource]
-      exporters: [otlphttp]
+      exporters: [otlp/launchdarkly]
 ```

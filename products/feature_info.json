@@ -63,6 +63,10 @@
     "description": "Use a listener pattern to subscribe to flag change notifications.",
     "name": "Subscribing to flag changes"
   },
+  "flagOverrides": {
+    "description": "Force individual flags and segments to definitions from local files, whether or not the SDK can reach LaunchDarkly. Other flags keep using LaunchDarkly data. Experimental.",
+    "name": "Flag overrides"
+  },
   "hooks": {
     "description": "Define callbacks that are executed by the SDK at various points of interest, usually for metrics or tracing.",
     "name": "Hooks"

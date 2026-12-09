@@ -19,9 +19,11 @@ runs:
         ./scripts/ci/check-json-schemas.sh
 
     - name: Set up Go
-      uses: actions/setup-go@v5
+      uses: ./.github/actions/setup-go
       with:
-        go-version: 1.22
+        cache-dependency-path: |
+          tool/go.sum
+          api/go.sum
 
     - name: Test Go Tool Module
       shell: bash
@@ -34,10 +36,18 @@ runs:
         cd api && go test ./...
 
     - name: Setup node
-      uses: actions/setup-node@v4
+      uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
       with:
-        node-version: 20.x
+        node-version: 24.x
         registry-url: 'https://registry.npmjs.org'
+
+    - name: Cache npm downloads
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.npm
+        key: npm-${{ runner.os }}-${{ hashFiles('api-js/package.json') }}
+        restore-keys: |
+          npm-${{ runner.os }}-
 
     - name: Build JS API
       shell: bash

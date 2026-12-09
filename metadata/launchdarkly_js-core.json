@@ -132,6 +132,38 @@
         "variationDetail": { "introduced": "4.1.2" }
       }
     },
+    "node-client-sdk": {
+      "name": "Node.js Client SDK",
+      "type": "client-side",
+      "path": "packages/sdk/node-client",
+      "languages": ["JavaScript", "TypeScript"],
+      "releases": {
+        "tag-prefix": "node-client-sdk-"
+      },
+      "userAgents": ["NodeClientSide"],
+      "features": {
+        "allFlags": { "introduced": "1.0" },
+        "appMetadata": { "introduced": "2.0.4" },
+        "bigSegments": { "introduced": "1.0" },
+        "bootstrapping": { "introduced": "1.0" },
+        "contexts": { "introduced": "3.0" },
+        "eventCompression": { "introduced": "4.0" },
+        "experimentation": { "introduced": "1.1" },
+        "fdv2": { "introduced": "4.0" },
+        "flagChanges": { "introduced": "1.0" },
+        "hooks": { "introduced": "3.4" },
+        "inlineContextCustomEvents": { "introduced": "3.4" },
+        "offlineMode": { "introduced": "4.0" },
+        "perContextSummaryEvents": { "introduced": "3.4" },
+        "pluginSupport": { "introduced": "3.4" },
+        "pollingResponseCompression": { "introduced": "4.0" },
+        "privateAttrs": { "introduced": "1.0" },
+        "relayProxyProxy": { "introduced": "1.0" },
+        "secureMode": { "introduced": "1.0" },
+        "track": { "introduced": "1.0" },
+        "variationDetail": { "introduced": "1.0" }
+      }
+    },
     "node-server": {
       "name": "Node.js Server SDK",
       "type": "server-side",
@@ -151,6 +183,7 @@
         "fdv2": { "introduced": "9.10" },
         "fileDataSource": { "introduced": "1.0" },
         "flagChanges": { "introduced": "1.0" },
+        "flagOverrides": { "introduced": "9.15" },
         "hooks": { "introduced": "9.3" },
         "inlineContextCustomEvents": { "introduced": "9.7.7" },
         "migrations": { "introduced": "9.0" },
@@ -204,18 +237,17 @@
       "type": "ai",
       "path": "packages/sdk/server-ai",
       "languages": ["JavaScript", "TypeScript"],
+      "aiSdkNames": ["@launchdarkly/server-sdk-ai"],
       "releases": {
         "tag-prefix": "server-sdk-ai-"
       },
       "userAgents": ["NodeJSAIClient"],
       "features": {
         "aiAgentConfig": { "introduced": "0.11" },
+        "aiAgentGraph": { "introduced": "0.17" },
         "aiCompletionConfig": { "introduced": "0.1" },
         "aiJudgeConfig": { "introduced": "0.14" },
-        "aiTrackMetrics": { "introduced": "0.1" },
-        "contexts": { "introduced": "0.1" },
-        "experimentation": { "introduced": "0.1" },
-        "privateAttrs": { "introduced": "0.1" }
+        "aiTrackMetrics": { "introduced": "0.1" }
       }
     },
     "shopify-oxygen": {
@@ -260,6 +292,35 @@
         "experimentation": { "introduced": "1.2.0" },
         "secureMode": { "introduced": "1.0" },
         "track": { "introduced": "1.2" }
+      }
+    },
+    "vue": {
+      "name": "Vue SDK",
+      "type": "client-side",
+      "path": "packages/sdk/vue",
+      "languages": ["JavaScript", "TypeScript"],
+      "releases": {
+        "tag-prefix": "vue-client-sdk-"
+      },
+      "wrapperNames": ["vue-client-sdk"],
+      "features": {
+        "allFlags": { "introduced": "1.0" },
+        "appMetadata": { "introduced": "1.0" },
+        "bigSegments": { "introduced": "1.0" },
+        "bootstrapping": { "introduced": "1.0" },
+        "contexts": { "introduced": "2.0" },
+        "experimentation": { "introduced": "1.0" },
+        "fdv2": { "introduced": "3.0" },
+        "flagChanges": { "introduced": "1.0" },
+        "hooks": { "introduced": "2.4" },
+        "inlineContextCustomEvents": { "introduced": "2.4" },
+        "perContextSummaryEvents": { "introduced": "2.4" },
+        "pluginSupport": { "introduced": "2.4" },
+        "privateAttrs": { "introduced": "1.0" },
+        "relayProxyProxy": { "introduced": "1.0" },
+        "secureMode": { "introduced": "1.0" },
+        "track": { "introduced": "1.0" },
+        "variationDetail": { "introduced": "1.0" }
       }
     }
   }

@@ -8,11 +8,11 @@ description: |
   End-to-end runner for the `observability/initialize` snippet body.
 
   The wrappee body is a complete entrypoint: it imports
-  `createApp`, `App`, `LDPlugin`, `Observability`, `SessionReplay`,
+  `createApp`, `App`, `LDVuePlugin`, `Observability`, `SessionReplay`,
   etc. (the symbols come from the matching `observability/import`
   snippet — but Vue's main.js style puts the imports at module scope
   alongside the runtime calls), calls `createApp(App)`, registers
-  `LDPlugin` with the client-side ID + plugins list, and mounts to
+  `LDVuePlugin` with the client-side ID, context, and plugins, and mounts to
   `#app`. The companion App.vue renders a known sentinel that the
   poll loop watches for.
 
@@ -36,7 +36,7 @@ validation:
 ```javascript
 import { createApp } from 'vue';
 import App from './App.vue';
-import { LDPlugin } from 'launchdarkly-vue-client-sdk';
+import { LDVuePlugin } from '@launchdarkly/vue-client-sdk';
 import Observability, { LDObserve } from '@launchdarkly/observability';
 import SessionReplay, { LDRecord } from '@launchdarkly/session-replay';
 

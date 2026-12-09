@@ -36,6 +36,9 @@
   "dotnet-server-sdk": [
     "C#"
   ],
+  "dotnet-server-sdk-ai": [
+    "C#"
+  ],
   "electron": [
     "JavaScript",
     "TypeScript"
@@ -51,7 +54,37 @@
   "flutter-client-sdk": [
     "Dart"
   ],
+  "go-ai-bedrock-agents": [
+    "Go"
+  ],
+  "go-ai-bedrock-messages": [
+    "Go"
+  ],
+  "go-ai-claude-agents": [
+    "Go"
+  ],
+  "go-ai-claude-messages": [
+    "Go"
+  ],
+  "go-ai-langchain-agents": [
+    "Go"
+  ],
+  "go-ai-langchain-messages": [
+    "Go"
+  ],
+  "go-ai-openai-agents": [
+    "Go"
+  ],
+  "go-ai-openai-messages": [
+    "Go"
+  ],
+  "go-ai-server": [
+    "Go"
+  ],
   "go-server-sdk": [
+    "Go"
+  ],
+  "go-server-sdk-ai": [
     "Go"
   ],
   "haskell-server-sdk": [
@@ -59,6 +92,61 @@
   ],
   "java-server-sdk": [
     "Java"
+  ],
+  "java-server-sdk-ai": [
+    "Java"
+  ],
+  "js-ai-claude-agents": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-claude-messages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-langchain-agents": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-langchain-messages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-litellm-agents": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-litellm-messages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-node": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-openai-agents": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-openai-messages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-server": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-typesafe": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-vercel-agents": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-vercel-messages": [
+    "JavaScript",
+    "TypeScript"
   ],
   "js-client-sdk": [
     "JavaScript",
@@ -78,7 +166,52 @@
   "php-server-sdk": [
     "PHP"
   ],
+  "python-ai": [
+    "Python"
+  ],
+  "python-ai-claude-agents": [
+    "Python"
+  ],
+  "python-ai-claude-messages": [
+    "Python"
+  ],
+  "python-ai-langchain-agents": [
+    "Python"
+  ],
+  "python-ai-langchain-messages": [
+    "Python"
+  ],
+  "python-ai-litellm-agents": [
+    "Python"
+  ],
+  "python-ai-litellm-messages": [
+    "Python"
+  ],
+  "python-ai-openai-agents": [
+    "Python"
+  ],
+  "python-ai-openai-messages": [
+    "Python"
+  ],
+  "python-ai-opencode-agents": [
+    "Python"
+  ],
+  "python-ai-server": [
+    "Python"
+  ],
+  "python-ai-typesafe": [
+    "Python"
+  ],
+  "python-ai-vercel-agents": [
+    "Python"
+  ],
+  "python-ai-vercel-messages": [
+    "Python"
+  ],
   "python-server-sdk": [
+    "Python"
+  ],
+  "python-server-sdk-ai": [
     "Python"
   ],
   "react-client-sdk": [
@@ -96,6 +229,9 @@
     "BrightScript"
   ],
   "ruby-server-sdk": [
+    "Ruby"
+  ],
+  "ruby-server-sdk-ai": [
     "Ruby"
   ],
   "rust-server-sdk": [

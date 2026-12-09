@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-pnpm i launchdarkly-node-client-sdk
+pnpm i @launchdarkly/node-client-sdk
 ```

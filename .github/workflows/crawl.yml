@@ -6,6 +6,8 @@ on:
 env:
   DB_NAME: metadata.sqlite3
   METADATA_DIR: metadata
+  SQLITE_TOOLS_URL: https://sqlite.org/2026/sqlite-tools-linux-x64-3530400.zip
+  SQLITE_TOOLS_SHA256: 7a6f4d1720e4bc13faa3d934bfce37b816a496c0a2480deacd64cfd8be6cf224
 jobs:
   crawl:
     runs-on: ubuntu-latest
@@ -13,12 +15,26 @@ jobs:
       contents: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-go
         with:
-            go-version: 1.22
+          cache-dependency-path: tool/go.sum
+      - name: Cache sqldiff
+        id: sqldiff
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.local/bin/sqldiff
+          key: sqldiff-${{ runner.os }}-${{ env.SQLITE_TOOLS_SHA256 }}
       - name: Install sqldiff
-        run: sudo apt-get install -y sqlite3-tools
+        if: steps.sqldiff.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/.local/bin
+          curl -fsSL --retry 5 --retry-all-errors -o /tmp/sqlite-tools.zip "$SQLITE_TOOLS_URL"
+          echo "$SQLITE_TOOLS_SHA256  /tmp/sqlite-tools.zip" | sha256sum -c -
+          unzip -oj /tmp/sqlite-tools.zip sqldiff -d ~/.local/bin
+      - name: Put sqldiff on PATH
+        run: echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Crawl repos
         id: crawl
         env:
@@ -53,7 +69,7 @@ jobs:
           ./scripts/generate-products.sh
       - name: Create PR
         if: steps.generate.outcome == 'success'
-        uses: peter-evans/create-pull-request@c5a7806660adbe173f04e3e038b0ccdcd758773c # v6.1.0
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
