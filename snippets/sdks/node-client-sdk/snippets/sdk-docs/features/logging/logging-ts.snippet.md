@@ -10,11 +10,11 @@ validation:
 ---
 
 ```ts
-import * as ld from '@launchdarkly/node-client-sdk';
+import * as LaunchDarkly from 'launchdarkly-node-client-sdk';
 
-const options: ld.LDOptions = { logger: ld.basicLogger({ level: 'debug' }) };
+const logger: LaunchDarkly.LDLogger = LaunchDarkly.basicLogger({ level: 'debug' });
+const options: LaunchDarkly.LDOptions = { logger: logger };
 
-const client = ld.createClient('example-client-side-id', context, options);
-client.start();
+const client = LaunchDarkly.initialize( 'example-client-side-id', user, options);
 
 ```

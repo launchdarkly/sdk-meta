@@ -9,9 +9,9 @@ validation:
 ---
 
 ```ts
-import * as ld from '@launchdarkly/node-client-sdk';
+import { initialize, LDOptions } from 'launchdarkly-node-client-sdk';
 
-const options: ld.LDOptions = { localStoragePath: './cache' };
-const client = ld.createClient('example-client-side-id', context, options);
-client.start();
+const options: LDOptions = { bootstrap: 'localStorage' };
+
+const client = initialize('example-client-side-id', context, options);
 ```

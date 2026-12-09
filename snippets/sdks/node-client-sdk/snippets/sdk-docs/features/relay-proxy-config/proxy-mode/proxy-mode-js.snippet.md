@@ -10,8 +10,8 @@ validation:
 
 ```js
 const options = {
-  streamUri: 'https://your-relay-proxy.com:8030',
-  baseUri: 'https://your-relay-proxy.com:8030',
-  eventsUri: 'https://your-relay-proxy.com:8030'
+  streamUrl: 'https://your-relay-proxy.com:8030',
+  baseUrl: 'https://your-relay-proxy.com:8030',
+  eventsUrl: 'https://your-relay-proxy.com:8030'
 };
 ```
