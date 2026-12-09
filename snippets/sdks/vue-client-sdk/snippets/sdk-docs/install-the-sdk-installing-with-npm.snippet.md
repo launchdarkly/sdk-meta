@@ -10,7 +10,7 @@ validation:
 ---
 
 ```shell
-npm install --save launchdarkly-vue-client-sdk
+npm install --save @launchdarkly/vue-client-sdk
 npm install @launchdarkly/observability # optional observability plugin
 npm install @launchdarkly/session-replay # optional session replay plugin
 ```

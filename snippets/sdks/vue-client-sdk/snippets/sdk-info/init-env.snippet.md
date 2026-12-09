@@ -6,17 +6,14 @@ lang: javascript
 file: vue-client-sdk/init-env.txt
 description: |
   Client initialization snippet for vue-client-sdk reading the client-side ID
-  from an environment variable. Not validated: the browser bundle leaves
-  process.env.LAUNCHDARKLY_CLIENT_SIDE_ID undefined, and LDPlugin throws
-  synchronously on a missing clientSideID during `app.use(...)` — before
-  `app.mount(...)` — so even vue-syntax-only's App.vue sentinel never renders.
+  from a Vite environment variable. Not validated: requires the app's build-time environment.
 ---
 
 ```javascript
 // Add the code below to your main.js file.
 import { createApp } from 'vue';
 import App from './App.vue';
-import { LDPlugin } from 'launchdarkly-vue-client-sdk';
+import { LDVuePlugin } from '@launchdarkly/vue-client-sdk';
 
 const app = createApp(App);
 
@@ -27,10 +24,9 @@ const context = {
   name: 'Sandy',
 };
 
-// Reads your client-side ID from the LAUNCHDARKLY_CLIENT_SIDE_ID
-// environment variable, so one build can run in every environment.
-app.use(LDPlugin, {
-  clientSideID: process.env.LAUNCHDARKLY_CLIENT_SIDE_ID,
+// Vite reads VITE_LAUNCHDARKLY_CLIENT_SIDE_ID from your environment at build time.
+app.use(LDVuePlugin, {
+  clientSideID: import.meta.env.VITE_LAUNCHDARKLY_CLIENT_SIDE_ID,
   context: context
 });
 

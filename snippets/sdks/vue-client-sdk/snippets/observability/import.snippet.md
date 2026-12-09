@@ -12,7 +12,7 @@ validation:
 ```javascript
 import { createApp } from 'vue'
 import App from './App.vue'
-import { LDPlugin } from 'launchdarkly-vue-client-sdk'
+import { LDVuePlugin } from '@launchdarkly/vue-client-sdk'
 import Observability, { LDObserve } from '@launchdarkly/observability'
 import SessionReplay, { LDRecord } from '@launchdarkly/session-replay'
 ```

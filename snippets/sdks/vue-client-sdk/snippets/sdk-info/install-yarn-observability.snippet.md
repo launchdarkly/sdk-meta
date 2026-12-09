@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-yarn add launchdarkly-vue-client-sdk @launchdarkly/observability @launchdarkly/session-replay
+yarn add @launchdarkly/vue-client-sdk @launchdarkly/observability @launchdarkly/session-replay
 ```

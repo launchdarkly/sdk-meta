@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-npm i launchdarkly-vue-client-sdk @launchdarkly/observability @launchdarkly/session-replay
+npm i @launchdarkly/vue-client-sdk @launchdarkly/observability @launchdarkly/session-replay
 ```
