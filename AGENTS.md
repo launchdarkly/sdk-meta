@@ -25,4 +25,5 @@ This repo is a monorepo. For most work the first thing to read is the per-subtre
 ## Conventions across the repo
 
 - Conventional Commits with a scope: `feat(snippets): …`, `fix(metadata): …`, `chore: …`. release-please drives changelogs and version bumps from these.
+- Every snippet change must use `fix(snippets): …` or `feat(snippets): …`, not `chore` or `docs`. See [snippet commit messages](snippets/CLAUDE.md#commit-messages) for how to correct a merged PR.
 - Two release-please packages: `api-js` and `snippets`. Each ships its own tag (`api-js/vX.Y.Z`, `snippets/vX.Y.Z`) and changelog.

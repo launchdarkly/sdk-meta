@@ -2,6 +2,8 @@
 
 How to write or change a `.snippet.md` file. For repo navigation, scaffold internals, validator harness internals, and CI wiring, see [../CLAUDE.md](../CLAUDE.md).
 
+Use `fix(snippets): …` or `feat(snippets): …` for every snippet change so it reaches consumers in a release. See [snippet commit messages](../CLAUDE.md#commit-messages) for how to correct a merged PR.
+
 A snippet lives at `sdks/<sdk>/snippets/<group>/<name>.snippet.md` (or `sdks/_shared/snippets/<group>/<name>.snippet.md` for cross-SDK snippets). It is a single Markdown file with YAML frontmatter and one fenced code block:
 
 ```markdown
