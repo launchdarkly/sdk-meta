@@ -10,5 +10,5 @@ validation:
 ---
 
 ```shell
-npm install launchdarkly-node-client-sdk
+npm install @launchdarkly/node-client-sdk
 ```

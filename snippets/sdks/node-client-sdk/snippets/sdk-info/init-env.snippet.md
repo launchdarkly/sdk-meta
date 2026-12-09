@@ -10,7 +10,7 @@ validation:
 ---
 
 ```javascript
-import * as LaunchDarkly from 'launchdarkly-node-client-sdk';
+import { createClient } from '@launchdarkly/node-client-sdk';
 
 // A "context" is a data object representing users, devices, organizations, and other entities.
 const context = {
@@ -20,12 +20,15 @@ const context = {
 
 // Reads your client-side ID from the LAUNCHDARKLY_CLIENT_SIDE_ID
 // environment variable, so one build can run in every environment.
-const client = LaunchDarkly.initialize(process.env.LAUNCHDARKLY_CLIENT_SIDE_ID, context);
+const client = createClient(process.env.LAUNCHDARKLY_CLIENT_SIDE_ID, context);
+client.start();
 
-try {
-  await client.waitForInitialization(5);
+const result = await client.waitForInitialization({ timeout: 5 });
+if (result.status === 'complete') {
   // Initialization succeeded
-} catch (err) {
-  // Initialization failed or did not complete before timeout
+} else if (result.status === 'failed') {
+  console.error('Initialization failed:', result.error);
+} else {
+  // Initialization did not complete before the timeout
 }
 ```
