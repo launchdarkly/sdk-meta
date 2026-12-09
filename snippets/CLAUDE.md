@@ -446,7 +446,17 @@ go test ./...
 
 ### Commit messages
 
-Conventional Commits with `snippets` scope: `feat(snippets): …`, `fix(snippets): …`, `chore(snippets): …`, `docs(snippets): …`. The release-please config drives `snippets/CHANGELOG.md` and the `snippets/vX.Y.Z` release from these.
+Every snippet change must be releasable. Use `fix(snippets): …` for a correction or `feat(snippets): …` for an addition, including in the squash commit title. Don't use `chore` or `docs` for snippet changes: neither triggers a snippets release on its own.
+
+If a snippet PR was squash-merged with a non-releasable type and hasn't shipped yet, edit the original PR description. Add this block as plain text (no code fences), with a message that describes the change:
+
+```text
+BEGIN_COMMIT_OVERRIDE
+fix(snippets): correct the SDK initialization example
+END_COMMIT_OVERRIDE
+```
+
+Add an override to each affected PR. Release Please reads the overrides on its next run for a push to `main`; editing a PR description doesn't start the workflow. Verify that the Release Please PR includes the snippet changes, then merge it to publish the `snippets/vX.Y.Z` release.
 
 ### When the existing validator can't validate a snippet
 
