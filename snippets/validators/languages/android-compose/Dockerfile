@@ -9,7 +9,8 @@
 # than bump that shared validator (and risk every existing android
 # snippet), this is a separate Kotlin-2.0 + Compose project. Type-check
 # only via `compileDebugKotlin` — no emulator, no run.
-FROM eclipse-temurin:17-jdk-noble
+ARG ANDROID_IMAGE
+FROM ${ANDROID_IMAGE}
 
 RUN apt-get update -o Acquire::Retries=5 \
         -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 \
@@ -21,7 +22,7 @@ ENV ANDROID_HOME=/opt/android-sdk
 ENV ANDROID_SDK_ROOT=${ANDROID_HOME}
 ENV PATH="${ANDROID_HOME}/cmdline-tools/latest/bin:${ANDROID_HOME}/platform-tools:/opt/gradle/gradle-8.9/bin:${PATH}"
 
-ARG CMDLINE_TOOLS_VERSION=11076708
+ARG CMDLINE_TOOLS_VERSION
 RUN mkdir -p ${ANDROID_HOME}/cmdline-tools \
     && curl -fsSL --retry 3 --retry-delay 5 --max-time 600 "https://dl.google.com/android/repository/commandlinetools-linux-${CMDLINE_TOOLS_VERSION}_latest.zip" -o /tmp/tools.zip \
     && unzip -q /tmp/tools.zip -d ${ANDROID_HOME}/cmdline-tools \
@@ -41,10 +42,10 @@ RUN n=0; \
 RUN curl -fsSL --retry 3 --max-time 600 "https://services.gradle.org/distributions/gradle-8.9-bin.zip" -o /tmp/gradle.zip \
     && mkdir -p /opt/gradle && unzip -q /tmp/gradle.zip -d /opt/gradle && rm /tmp/gradle.zip
 
-ARG LD_ANDROID_SDK_VERSION=5.13.1
-ARG LD_ANDROID_OBSERVABILITY_VERSION=0.60.0
-ARG KOTLIN_VERSION=2.0.21
-ARG AGP_VERSION=8.5.2
+ARG LD_ANDROID_SDK_VERSION
+ARG LD_ANDROID_OBSERVABILITY_VERSION
+ARG KOTLIN_VERSION
+ARG AGP_VERSION
 
 WORKDIR /opt/compose-lib
 
