@@ -10,5 +10,5 @@ description: "Android observability plugin in section \"Install the plugin\" (Gr
 
 ```java
 implementation 'com.launchdarkly:launchdarkly-android-client-sdk:5.+'
-implementation 'com.launchdarkly:launchdarkly-observability-android:0.60.0'
+implementation 'com.launchdarkly:launchdarkly-observability-android:0.71.0'
 ```

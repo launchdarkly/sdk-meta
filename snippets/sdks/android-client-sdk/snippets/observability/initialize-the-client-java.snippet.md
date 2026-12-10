@@ -15,9 +15,7 @@ String mobileKey = "example-mobile-key";
 LDConfig ldConfig = new LDConfig.Builder(AutoEnvAttributes.Enabled)
     .mobileKey(mobileKey)
     .plugins(Components.plugins().setPlugins(
-      Collections.<Plugin>singletonList(
-        new Observability(this.getApplication(), mobileKey, ObservabilityOptions.builder().build(), null)
-      )
+      Collections.<Plugin>singletonList(new Observability(this.getApplication(), mobileKey))
     ))
     // other options
     .build();

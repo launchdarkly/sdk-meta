@@ -24,8 +24,7 @@ LDConfig ldConfig = new LDConfig.Builder(AutoEnvAttributes.Enabled)
               .resourceAttributes(Attributes.of(
                 AttributeKey.stringKey("serviceName"), "example-service"
               ))
-              .build(),
-            null
+              .build()
           )
         )
       )
