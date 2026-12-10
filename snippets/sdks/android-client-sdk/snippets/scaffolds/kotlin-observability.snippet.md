@@ -16,7 +16,7 @@ description: |
   The body is spliced inside `BaseApplication.onCreate()`'s unreachable
   `if (false)` block, so `this@BaseApplication` and the SDK/plugin
   init surfaces have a legal home; the harness's import-lift pre-step
-  hoists any `import …` lines the fragment carries up to file scope.
+  hoists any `import ...` lines the fragment carries up to file scope.
   File-scope stubs stand in for the ambient values the fragments
   assume from surrounding application code (`mobileKey`, a `text`
   log message, a request `url`, a `privacyProfile` the option-only
@@ -38,6 +38,7 @@ package com.launchdarkly.hello_android
 import android.app.Application
 import android.app.Activity
 import android.os.Bundle
+import androidx.activity.ComponentActivity
 import androidx.appcompat.app.AppCompatActivity
 import com.launchdarkly.sdk.*
 import com.launchdarkly.sdk.android.*
@@ -65,7 +66,7 @@ import kotlinx.coroutines.*
 import okhttp3.Request
 
 // File-scope stubs for the ambient values observability fragments assume
-// from surrounding application code. Never read at runtime — the body is
+// from surrounding application code. Never read at runtime -- the body is
 // spliced into an unreachable `if (false)` block.
 @Suppress("UNUSED")
 val mobileKey: String = ""
@@ -80,6 +81,9 @@ var privacyProfile: PrivacyProfile? = null
 // Stand-in for the application work the tracing fragments wrap in a span.
 @Suppress("UNUSED")
 fun performDatabaseQuery() {}
+// Stand-in for the application work the record-errors fragment wraps in a try block.
+@Suppress("UNUSED")
+fun processPayment() {}
 
 @Suppress("UNUSED_VARIABLE", "UNREACHABLE_CODE", "UNUSED_EXPRESSION")
 class BaseApplication : Application() {
