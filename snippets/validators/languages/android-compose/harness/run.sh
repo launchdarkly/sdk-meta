@@ -1,7 +1,7 @@
 #!/bin/sh
 # Type-checks a staged Android Compose / View masking fragment against the
 # real observability plugin + Jetpack Compose, using the pre-baked
-# Kotlin-2.0 library project at /opt/compose-lib. No emulator, no run —
+# Kotlin-2.0 library project at /opt/compose-lib. No emulator, no run --
 # a clean `compileDebugKotlin` means the fragment parses and type-checks
 # against the real `Modifier.ldMask()` / `View.ldMask()` APIs.
 set -eu

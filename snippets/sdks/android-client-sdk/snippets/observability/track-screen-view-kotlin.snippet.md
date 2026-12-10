@@ -10,7 +10,7 @@ validation:
 ---
 
 ```kotlin
-// Convenience — name only
+// Convenience: name only
 LDObserve.trackScreenView(name = "ProductDetail")
 
 // With category

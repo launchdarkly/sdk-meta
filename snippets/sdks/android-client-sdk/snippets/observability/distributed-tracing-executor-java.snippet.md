@@ -22,7 +22,7 @@ try (Scope parentScope = parentSpan.makeCurrent()) {
     executor.execute(() -> {
         try (Scope scope = ctx.makeCurrent()) {
             Span nestedSpan = LDObserve.Companion.startSpan("nestedSpan", new HashMap<>());
-            // do work — nestedSpan is a child of parentSpan
+            // do work; nestedSpan is a child of parentSpan
             nestedSpan.end();
         }
     });

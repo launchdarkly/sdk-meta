@@ -9,7 +9,7 @@ description: |
   fragments. Same `android-client` container / parse mode as the kotlin
   observability scaffold, but for Java: the body is spliced into a
   method of an `AppCompatActivity` host (so `this.getApplication()`
-  resolves), the harness lifts any `import …;` the fragment carries to
+  resolves), the harness lifts any `import ...;` the fragment carries to
   file scope, and the scaffold supplies the SDK / observability / OTel
   imports the fragments assume plus ambient stubs (`mobileKey`, a
   request `url`, an `executor`). OTel types are imported explicitly, not

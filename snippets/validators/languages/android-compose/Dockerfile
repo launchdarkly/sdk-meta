@@ -4,11 +4,11 @@
 # custom-masking doc fragments (Jetpack Compose `Modifier.ldMask()` /
 # `ldUnmask()` and the View `EditText.ldMask()`). These need Jetpack
 # Compose, and the plugin's Compose masking API is built against
-# androidx.compose 1.7.x, which carries Kotlin 1.9/2.0 metadata — so it
+# androidx.compose 1.7.x, which carries Kotlin 1.9/2.0 metadata -- so it
 # can't be compiled by the Kotlin-1.8 `android-client` validator. Rather
 # than bump that shared validator (and risk every existing android
 # snippet), this is a separate Kotlin-2.0 + Compose project. Type-check
-# only via `compileDebugKotlin` — no emulator, no run.
+# only via `compileDebugKotlin` -- no emulator, no run.
 ARG ANDROID_IMAGE
 FROM ${ANDROID_IMAGE}
 
