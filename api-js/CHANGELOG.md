@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.6.16](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.15...api-js/v0.6.16) (2026-12-09)
+## [0.6.16](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.15...api-js/v0.6.16) (2026-12-10)
 
 
 ### Bug Fixes

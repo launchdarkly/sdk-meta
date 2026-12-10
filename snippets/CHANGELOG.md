@@ -1,12 +1,13 @@
 # Changelog
 
-## [0.35.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.35.0...snippets/v0.35.1) (2026-12-09)
+## [0.35.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.35.0...snippets/v0.35.1) (2026-12-10)
 
 
 ### Bug Fixes
 
 * **snippets:** add Node client v4 feature docs snippets alongside v3 ([3369409](https://github.com/launchdarkly/sdk-meta/commit/336940977d24b7e83a9107c265b17b902d57ffb9))
 * **snippets:** bump Erlang server SDK install pins to 3.13.1 ([d04adf7](https://github.com/launchdarkly/sdk-meta/commit/d04adf700a2971e18f29fd241c4197570c6a40a7))
+* **snippets:** make android validator dependency resolution resilient to Maven Central 429s ([#674](https://github.com/launchdarkly/sdk-meta/issues/674)) ([a61ecbd](https://github.com/launchdarkly/sdk-meta/commit/a61ecbd05338195d63a304babcbc9eb16f52b3f6))
 * **snippets:** migrate Node client onboarding to SDK v4 ([8925f0d](https://github.com/launchdarkly/sdk-meta/commit/8925f0d32f4ebf6e8b9812ec2f757e3cd5c99ab9))
 * **snippets:** migrate Vue onboarding and observability to SDK v3 ([ca94129](https://github.com/launchdarkly/sdk-meta/commit/ca94129e4b975fc995be3e954dccd8e80bc4ce3b))
 * **snippets:** update Android observability SDK to 0.71.0 ([ca684fb](https://github.com/launchdarkly/sdk-meta/commit/ca684fbc2a3937300557cf793f6c2aa42816bda7))
