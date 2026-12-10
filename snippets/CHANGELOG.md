@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.35.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.35.0...snippets/v0.35.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **snippets:** add Node client v4 feature docs snippets alongside v3 ([3369409](https://github.com/launchdarkly/sdk-meta/commit/336940977d24b7e83a9107c265b17b902d57ffb9))
+* **snippets:** bump Erlang server SDK install pins to 3.13.1 ([d04adf7](https://github.com/launchdarkly/sdk-meta/commit/d04adf700a2971e18f29fd241c4197570c6a40a7))
+* **snippets:** migrate Node client onboarding to SDK v4 ([8925f0d](https://github.com/launchdarkly/sdk-meta/commit/8925f0d32f4ebf6e8b9812ec2f757e3cd5c99ab9))
+* **snippets:** migrate Vue onboarding and observability to SDK v3 ([ca94129](https://github.com/launchdarkly/sdk-meta/commit/ca94129e4b975fc995be3e954dccd8e80bc4ce3b))
+* **snippets:** update Android observability SDK to 0.71.0 ([ca684fb](https://github.com/launchdarkly/sdk-meta/commit/ca684fbc2a3937300557cf793f6c2aa42816bda7))
+* **snippets:** update Java server SDK and OpenFeature provider pins ([3d03f3e](https://github.com/launchdarkly/sdk-meta/commit/3d03f3e6562cfe3fe9a0f2ad3ad84b9a80044562))
+* **snippets:** use @vercel/global-config in Vercel SDK snippets ([16663d0](https://github.com/launchdarkly/sdk-meta/commit/16663d01903b82e0e31b2918c40011fffa6ade42))
+
 ## [0.35.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.34.0...snippets/v0.35.0) (2026-12-04)
 
 
