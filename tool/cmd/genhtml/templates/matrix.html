@@ -8,12 +8,12 @@
 :root {
   color-scheme: light dark;
   --bg: #ffffff; --surface: #f7f8fa; --line: #e6e8ec; --text: #1b1f27; --text-2: #5b6270;
-  --text-3: #9aa1ad; --accent: #405bff; --accent-bg: #eef1ff; --hover: #f3f5f9;
+  --text-3: #9aa1ad; --accent: #405bff; --accent-bg: #eef1ff; --hover: #f3f5f9; --have: #e4e7ec; --have-hover: #d3d8e0; --have-text: #1b1f27;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #14161a; --surface: #1b1e24; --line: #2a2e36; --text: #e6e8ec; --text-2: #9aa1ad;
-    --text-3: #5d6470; --accent: #8a9bff; --accent-bg: #1f2447; --hover: #20242c;
+    --text-3: #5d6470; --accent: #8a9bff; --accent-bg: #1f2447; --hover: #20242c; --have: #2b3039; --have-hover: #394050; --have-text: #e6e8ec;
   }
 }
 * { box-sizing: border-box; }
@@ -51,6 +51,8 @@ td.first { font-size: 13px; height: 28px; white-space: nowrap; overflow: hidden;
 td.c, td.last { height: 28px; text-align: center; font-size: 12px; font-variant-numeric: tabular-nums; }
 td.c.ni, td.last { color: var(--text-3); }
 td.c.yes { color: var(--text-2); }
+td.c.ver, td.c.yes { background: var(--have); color: var(--have-text); }
+tbody tr.row:hover td.c.ver, tbody tr.row:hover td.c.yes { background: var(--have-hover); }
 tbody tr.row:hover td { background: var(--hover); }
 tr.grp td.first { border-right: 0; height: 36px; padding: 12px 12px 0; font-size: 11px; font-weight: 600;
   color: var(--text-2); }
