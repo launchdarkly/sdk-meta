@@ -17,6 +17,17 @@ var htmlTemplateBySDK string
 //go:embed templates/by-feature.html
 var htmlTemplateByFeature string
 
+//go:embed templates/matrix.html
+var htmlTemplateMatrix string
+
+// POC: proposed feature -> SDK types mapping. Kept outside the published products.
+//
+//go:embed poc_feature_sdk_types.json
+var pocFeatureSDKTypesJSON []byte
+
+// pocMappingPath overrides the embedded mapping when set.
+var pocMappingPath string
+
 const (
 	// MaxSDKSelection is the maximum number of SDKs that can be selected for comparison
 	MaxSDKSelection = 3
@@ -77,12 +88,13 @@ type FeatureData struct {
 func main() {
 	outputPath := flag.String("output", "products/features.html", "Output HTML file path")
 	dataPath := flag.String("data", "products", "Path to products directory")
-	view := flag.String("view", "by-sdk", "View type: by-sdk or by-feature")
+	view := flag.String("view", "by-sdk", "View type: by-sdk, by-feature or matrix")
+	flag.StringVar(&pocMappingPath, "poc-types", "", "POC: path to a feature -> SDK types JSON file (default: embedded)")
 	flag.Parse()
 
 	// Validate view parameter
-	if *view != "by-sdk" && *view != "by-feature" {
-		fmt.Fprintf(os.Stderr, "Error: invalid view '%s' (must be 'by-sdk' or 'by-feature')\n", *view)
+	if *view != "by-sdk" && *view != "by-feature" && *view != "matrix" {
+		fmt.Fprintf(os.Stderr, "Error: invalid view '%s' (must be 'by-sdk', 'by-feature' or 'matrix')\n", *view)
 		os.Exit(1)
 	}
 
@@ -118,6 +130,9 @@ func run(dataPath, outputPath, view string) error {
 	// Branch based on view type
 	if view == "by-sdk" {
 		return generateBySDKView(features, types, names, featureInfo, outputPath)
+	}
+	if view == "matrix" {
+		return generateMatrixView(features, types, names, featureInfo, outputPath)
 	}
 	return generateByFeatureView(features, types, names, featureInfo, outputPath)
 }

@@ -1,0 +1,163 @@
+{
+  "_comment": "POC ONLY. Proposed mapping from feature id to the SDK types the feature applies to. Derived from current data and widened by hand. Not part of the published products.",
+  "status": "proposed",
+  "features": {
+    "aiAgentConfig": [
+      "ai",
+      "ai-provider"
+    ],
+    "aiAgentGraph": [
+      "ai",
+      "ai-provider"
+    ],
+    "aiCompletionConfig": [
+      "ai",
+      "ai-provider"
+    ],
+    "aiJudgeConfig": [
+      "ai",
+      "ai-provider"
+    ],
+    "aiTrackMetrics": [
+      "ai",
+      "ai-provider"
+    ],
+    "allFlags": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "appMetadata": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "autoEnvAttrs": [
+      "client-side"
+    ],
+    "bigSegments": [
+      "client-side",
+      "server-side"
+    ],
+    "bootstrapping": [
+      "client-side"
+    ],
+    "contexts": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "eventCompression": [
+      "client-side",
+      "server-side"
+    ],
+    "experimentation": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "fdv2": [
+      "client-side",
+      "server-side"
+    ],
+    "fileDataSource": [
+      "server-side"
+    ],
+    "flagChanges": [
+      "client-side",
+      "server-side"
+    ],
+    "flagOverrides": [
+      "server-side"
+    ],
+    "hooks": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "inlineContextCustomEvents": [
+      "client-side",
+      "server-side"
+    ],
+    "inlineContextEvaluationEvents": [
+      "client-side",
+      "server-side"
+    ],
+    "migrations": [
+      "edge",
+      "server-side"
+    ],
+    "multiEnv": [
+      "client-side"
+    ],
+    "offlineMode": [
+      "client-side",
+      "server-side"
+    ],
+    "omitAnonContexts": [
+      "client-side",
+      "server-side"
+    ],
+    "otel": [
+      "server-side"
+    ],
+    "perContextSummaryEvents": [
+      "client-side"
+    ],
+    "pluginSupport": [
+      "client-side",
+      "server-side"
+    ],
+    "pollingResponseCompression": [
+      "client-side",
+      "server-side"
+    ],
+    "privateAttrs": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "relayProxyDaemon": [
+      "server-side"
+    ],
+    "relayProxyProxy": [
+      "client-side",
+      "server-side"
+    ],
+    "secureMode": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "storingData": [
+      "server-side"
+    ],
+    "storingDataConsul": [
+      "server-side"
+    ],
+    "storingDataDynamodb": [
+      "server-side"
+    ],
+    "storingDataRedis": [
+      "server-side"
+    ],
+    "testDataSource": [
+      "client-side",
+      "server-side"
+    ],
+    "track": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "variationDetail": [
+      "client-side",
+      "edge",
+      "server-side"
+    ],
+    "webProxy": [
+      "client-side",
+      "server-side"
+    ]
+  }
+}
