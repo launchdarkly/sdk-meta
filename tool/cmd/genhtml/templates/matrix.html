@@ -113,8 +113,7 @@ var DATA = {{.DataJSON}};
   }
 
   document.getElementById("note").textContent =
-    "Proposed mapping (" + (DATA.mappingStatus || "unknown") + ")" +
-    (DATA.unmapped ? ", " + DATA.unmapped + " unmapped features not shown" : "");
+    DATA.unmapped ? DATA.unmapped + " features with no SDK type on any tab are not shown" : "";
 
   var tabsEl = document.getElementById("tabs");
   DATA.tabs.forEach(function (t) {

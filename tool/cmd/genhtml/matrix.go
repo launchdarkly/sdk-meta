@@ -8,12 +8,6 @@ import (
 	"sort"
 )
 
-// pocMapping is the proposed feature -> SDK types mapping (POC only).
-type pocMapping struct {
-	Status   string              `json:"status"`
-	Features map[string][]string `json:"features"`
-}
-
 // MatrixSDK is one column of the matrix.
 type MatrixSDK struct {
 	ID   string `json:"id"`
@@ -50,7 +44,6 @@ type MatrixData struct {
 	SDKs     []MatrixSDK                      `json:"sdks"`
 	Features []MatrixFeature                  `json:"features"`
 	Cells    map[string]map[string]MatrixCell `json:"cells"`
-	Status   string                           `json:"mappingStatus"`
 	Unmapped int                              `json:"unmapped"`
 }
 
@@ -123,8 +116,7 @@ func buildMatrixData(
 	types map[string]string,
 	names map[string]string,
 	featureInfo map[string]FeatureInfo,
-	mapping pocMapping,
-) MatrixData {
+) (MatrixData, error) {
 	var sdks []MatrixSDK
 	for id, t := range types {
 		name := names[id]
@@ -158,7 +150,10 @@ func buildMatrixData(
 		if info.Name == "" {
 			info.Name = id
 		}
-		st := mapping.Features[id]
+		st := info.SDKTypes
+		if len(st) == 0 {
+			return MatrixData{}, fmt.Errorf("feature %q has no sdkTypes in feature_info.json", id)
+		}
 		if !onAnyTab(st) {
 			unmapped++
 			continue
@@ -185,7 +180,7 @@ func buildMatrixData(
 			cells[sdkID][id] = MatrixCell{Introduced: c.Introduced, Removed: c.Removed}
 		}
 	}
-	return MatrixData{Tabs: matrixTabs, Unmapped: unmapped, SDKs: sdks, Features: rows, Cells: cells, Status: mapping.Status}
+	return MatrixData{Tabs: matrixTabs, Unmapped: unmapped, SDKs: sdks, Features: rows, Cells: cells}, nil
 }
 
 func generateMatrixView(
@@ -195,18 +190,10 @@ func generateMatrixView(
 	featureInfo map[string]FeatureInfo,
 	outputPath string,
 ) error {
-	var mapping pocMapping
-	raw := pocFeatureSDKTypesJSON
-	if pocMappingPath != "" {
-		var err error
-		if raw, err = os.ReadFile(pocMappingPath); err != nil {
-			return fmt.Errorf("reading POC feature type mapping: %w", err)
-		}
+	data, err := buildMatrixData(features, types, names, featureInfo)
+	if err != nil {
+		return err
 	}
-	if err := json.Unmarshal(raw, &mapping); err != nil {
-		return fmt.Errorf("parsing POC feature type mapping: %w", err)
-	}
-	data := buildMatrixData(features, types, names, featureInfo, mapping)
 	if data.Unmapped > 0 {
 		fmt.Fprintf(os.Stderr, "matrix: %d features have no SDK type on any tab\n", data.Unmapped)
 	}

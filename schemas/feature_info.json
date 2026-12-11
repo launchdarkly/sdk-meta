@@ -8,7 +8,18 @@
     "SDKFeature" : {
       "type": "object",
       "description": "Description of an individual feature",
-      "required" : ["name", "description"]
+      "required" : ["name", "description", "sdkTypes"],
+      "properties": {
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "sdkTypes": {
+          "type": "array",
+          "description": "The SDK types the feature applies to",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "https://launchdarkly.com/sdk-meta/types.json#/$defs/SDKType" }
+        }
+      }
     }
   },
   "patternProperties" : {

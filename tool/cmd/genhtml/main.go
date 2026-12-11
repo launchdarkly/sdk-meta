@@ -20,14 +20,6 @@ var htmlTemplateByFeature string
 //go:embed templates/matrix.html
 var htmlTemplateMatrix string
 
-// POC: proposed feature -> SDK types mapping. Kept outside the published products.
-//
-//go:embed poc_feature_sdk_types.json
-var pocFeatureSDKTypesJSON []byte
-
-// pocMappingPath overrides the embedded mapping when set.
-var pocMappingPath string
-
 const (
 	// MaxSDKSelection is the maximum number of SDKs that can be selected for comparison
 	MaxSDKSelection = 3
@@ -44,8 +36,9 @@ type FeatureSupport struct {
 
 // FeatureInfo contains the name and description of a feature
 type FeatureInfo struct {
-	Name        string `json:"name"`
-	Description string `json:"description"`
+	Name        string   `json:"name"`
+	Description string   `json:"description"`
+	SDKTypes    []string `json:"sdkTypes"`
 }
 
 // SDK represents an SDK with its features
@@ -89,7 +82,6 @@ func main() {
 	outputPath := flag.String("output", "products/features.html", "Output HTML file path")
 	dataPath := flag.String("data", "products", "Path to products directory")
 	view := flag.String("view", "by-sdk", "View type: by-sdk, by-feature or matrix")
-	flag.StringVar(&pocMappingPath, "poc-types", "", "POC: path to a feature -> SDK types JSON file (default: embedded)")
 	flag.Parse()
 
 	// Validate view parameter
