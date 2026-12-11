@@ -15,10 +15,11 @@ products: #! Generate all the JSON products
 	./scripts/generate-products.sh
 
 .PHONY: html
-html: #! Generate SDK features HTML comparison pages (both views)
+html: #! Generate SDK features HTML pages (by-sdk, by-feature, matrix)
 	mkdir -p _site
 	cd tool && go run ./cmd/genhtml --view=by-sdk --output ../_site/by-sdk.html --data ../products
 	cd tool && go run ./cmd/genhtml --view=by-feature --output ../_site/by-feature.html --data ../products
+	cd tool && go run ./cmd/genhtml --view=matrix --output ../_site/matrix.html --data ../products
 	cp _site/by-sdk.html _site/index.html
 
 .PHONY: all

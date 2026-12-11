@@ -1,162 +1,319 @@
 {
   "aiAgentConfig": {
     "description": "Use an autonomous agent to perform multi-step tasks. Agents use a combination of available tools and strategies to complete goals like analyzing data, generating reports, or triggering actions.",
-    "name": "AI Agent Configuration"
+    "name": "AI Agent Configuration",
+    "sdkTypes": [
+      "ai",
+      "ai-provider"
+    ]
   },
   "aiAgentGraph": {
     "description": "Define a graph of interconnected agents that can collaborate to achieve complex objectives.",
-    "name": "AI Agent Graph"
+    "name": "AI Agent Graph",
+    "sdkTypes": [
+      "ai",
+      "ai-provider"
+    ]
   },
   "aiCompletionConfig": {
     "description": "Send prompts to an LLM to generate a single response.",
-    "name": "AI Completion Configuration"
+    "name": "AI Completion Configuration",
+    "sdkTypes": [
+      "ai",
+      "ai-provider"
+    ]
   },
   "aiJudgeConfig": {
     "description": "AI Configs automatically score responses using LLM-as-a-Judge, providing actionable data points for quality protection.",
-    "name": "AI Judge Configuration"
+    "name": "AI Judge Configuration",
+    "sdkTypes": [
+      "ai",
+      "ai-provider"
+    ]
   },
   "aiTrackMetrics": {
     "description": "Collect and report metrics specific to AI/ML workloads and flag evaluations.",
-    "name": "Tracking AI metrics"
+    "name": "Tracking AI metrics",
+    "sdkTypes": [
+      "ai",
+      "ai-provider"
+    ]
   },
   "allFlags": {
     "description": "Return the flag variations for all feature flags for a given context.",
-    "name": "Generate bootstrap details"
+    "name": "Generate bootstrap details",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "appMetadata": {
     "description": "Specify application and application version information.",
-    "name": "Application metadata"
+    "name": "Application metadata",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "autoEnvAttrs": {
     "description": "Automatically include device and application data in each evaluated context.",
-    "name": "Automatic environment attributes"
+    "name": "Automatic environment attributes",
+    "sdkTypes": [
+      "client-side"
+    ]
   },
   "bigSegments": {
     "description": "Configure a persistent store to hold segments that are either synced from external tools, or that contain an arbitrarily large number of contexts of any one context kind.",
-    "name": "Big segments"
+    "name": "Big segments",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "bootstrapping": {
     "description": "Provide an initial set of flag values that are immediately available during client initialization.",
-    "name": "Bootstrapping"
+    "name": "Bootstrapping",
+    "sdkTypes": [
+      "client-side"
+    ]
   },
   "contexts": {
     "description": "Evaluate flags based on contexts. A context is a generalized way of referring to the people, services, machines, or other resources that encounter feature flags. SDKs without this feature only support flag evaluation for users.",
-    "name": "Contexts and context kinds"
+    "name": "Contexts and context kinds",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "eventCompression": {
     "description": "Optionally support compressing event payloads sent to LaunchDarkly.",
-    "name": "Event Compression"
+    "name": "Event Compression",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "experimentation": {
     "description": "Connect a flag with one or more metrics to measure end-user behavior for different variations of a flag. Requires minimum SDK versions, but no SDK configuration.",
-    "name": "Experimentation"
+    "name": "Experimentation",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "fdv2": {
     "description": "Our second generation flag delivery protocol.",
-    "name": "Data Saving Mode"
+    "name": "Data Saving Mode",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "fileDataSource": {
     "description": "Use flag values, specified in JSON or YAML files, for all flag evaluations. Useful for testing or prototyping; do not use in production.",
-    "name": "Reading flags from a file"
+    "name": "Reading flags from a file",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "flagChanges": {
     "description": "Use a listener pattern to subscribe to flag change notifications.",
-    "name": "Subscribing to flag changes"
+    "name": "Subscribing to flag changes",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "flagOverrides": {
     "description": "Force individual flags and segments to definitions from local files, whether or not the SDK can reach LaunchDarkly. Other flags keep using LaunchDarkly data. Experimental.",
-    "name": "Flag overrides"
+    "name": "Flag overrides",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "hooks": {
     "description": "Define callbacks that are executed by the SDK at various points of interest, usually for metrics or tracing.",
-    "name": "Hooks"
+    "name": "Hooks",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "inlineContextCustomEvents": {
     "description": "The SDK will inline the context inside custom events.",
-    "name": "Inline Context In Custom Events"
+    "name": "Inline Context In Custom Events",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "inlineContextEvaluationEvents": {
     "description": "The SDK will inline the context inside evaluation events.",
-    "name": "Inline Context In Evaluation Events"
+    "name": "Inline Context In Evaluation Events",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "migrations": {
     "description": "Configure how to read and write data for an old and new system, determine which stage of a migration the application is in, execute the correct read and write calls for each stage.",
-    "name": "Migration flags"
+    "name": "Migration flags",
+    "sdkTypes": [
+      "edge",
+      "server-side"
+    ]
   },
   "multiEnv": {
     "description": "Evaluate flags from multiple environments using a single client instance",
-    "name": "Multiple environments"
+    "name": "Multiple environments",
+    "sdkTypes": [
+      "client-side"
+    ]
   },
   "offlineMode": {
     "description": "Close the SDK's connection to LaunchDarkly. Use cached or fallback values for each flag evaluation.",
-    "name": "Offline mode"
+    "name": "Offline mode",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "omitAnonContexts": {
     "description": "Optionally omit anonymous contexts from events.",
-    "name": "Omit Anonymous Contexts from Events"
+    "name": "Omit Anonymous Contexts from Events",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "otel": {
     "description": "Add flag evaluation information to OpenTelemetry spans.",
-    "name": "OpenTelemetry"
+    "name": "OpenTelemetry",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "perContextSummaryEvents": {
     "description": "The SDK supports emitting a summary event per-context.",
-    "name": "Per-Context Summary Events"
+    "name": "Per-Context Summary Events",
+    "sdkTypes": [
+      "client-side"
+    ]
   },
   "pluginSupport": {
     "description": "Provides SDK extensibility through the use of plugins.",
-    "name": "Plugin Support"
+    "name": "Plugin Support",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "pollingResponseCompression": {
     "description": "Supports receiving compressed polling responses.",
-    "name": "Polling Response Compression"
+    "name": "Polling Response Compression",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "privateAttrs": {
     "description": "Use context attribute values for targeting, but do not send them to LaunchDarkly.",
-    "name": "Private attributes"
+    "name": "Private attributes",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "relayProxyDaemon": {
     "description": "Configure the SDK to connect to a persistent store, such as the Relay Proxy's data store.",
-    "name": "Relay Proxy in daemon mode"
+    "name": "Relay Proxy in daemon mode",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "relayProxyProxy": {
     "description": "Configure the SDK to connect to alternate service endpoints, such as the Relay Proxy.",
-    "name": "Relay Proxy in proxy mode"
+    "name": "Relay Proxy in proxy mode",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "secureMode": {
     "description": "For clent-side SDKs, require a hash, signed with the SDK key for the LaunchDarkly environment, to evaluate flag variations. For server-side or edge SDKs, generate a secure mode hash.",
-    "name": "Secure mode"
+    "name": "Secure mode",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "storingData": {
     "description": "Configure an external database as a feature store. Persist flag data across application restarts.",
-    "name": "Storing data"
+    "name": "Storing data",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "storingDataConsul": {
     "description": "Configure Consul as a feature store. Persist flag data across application restarts.",
-    "name": "Storing data (Consul)"
+    "name": "Storing data (Consul)",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "storingDataDynamodb": {
     "description": "Configure DynamoDB as a feature store. Persist flag data across application restarts.",
-    "name": "Storing data (DynamoDB)"
+    "name": "Storing data (DynamoDB)",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "storingDataRedis": {
     "description": "Configure Redis as a feature store. Persist flag data across application restarts.",
-    "name": "Storing data (Redis)"
+    "name": "Storing data (Redis)",
+    "sdkTypes": [
+      "server-side"
+    ]
   },
   "testDataSource": {
     "description": "Mock data of an SDK. Useful for unit tests; cannot be used in production.",
-    "name": "Test data sources"
+    "name": "Test data sources",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   },
   "track": {
     "description": "Record actions taken in your application as events. You can connect to these events to metrics for use in experiments.",
-    "name": "Sending custom events"
+    "name": "Sending custom events",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "variationDetail": {
     "description": "Receive information about how a flag variation was calculated, for example, because it matched a specific targeting rule.",
-    "name": "Flag evaluation reasons"
+    "name": "Flag evaluation reasons",
+    "sdkTypes": [
+      "client-side",
+      "edge",
+      "server-side"
+    ]
   },
   "webProxy": {
     "description": "Configure the SDK to connect to LaunchDarkly through a web proxy.",
-    "name": "Web proxy configuration"
+    "name": "Web proxy configuration",
+    "sdkTypes": [
+      "client-side",
+      "server-side"
+    ]
   }
 }
