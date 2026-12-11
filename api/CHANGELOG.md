@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.7.16](https://github.com/launchdarkly/sdk-meta/compare/api/v0.7.15...api/v0.7.16) (2026-12-09)
+## [0.7.16](https://github.com/launchdarkly/sdk-meta/compare/api/v0.7.15...api/v0.7.16) (2026-12-10)
 
 
 ### Bug Fixes
