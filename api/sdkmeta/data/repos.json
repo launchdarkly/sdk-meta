@@ -86,6 +86,12 @@
   "java-server-sdk-ai": {
     "github": "launchdarkly/java-core"
   },
+  "js-ai-bedrock-agents": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-bedrock-messages": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
   "js-ai-claude-agents": {
     "github": "launchdarkly/js-ai-sdk"
   },

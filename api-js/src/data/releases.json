@@ -4624,9 +4624,15 @@
   "relay-proxy": [
     {
       "major": 9,
+      "minor": 2,
+      "date": "2026-12-11T21:23:53Z",
+      "eol": null
+    },
+    {
+      "major": 9,
       "minor": 1,
       "date": "2026-11-10T20:06:07Z",
-      "eol": null
+      "eol": "2027-12-11T00:00:00Z"
     },
     {
       "major": 9,
