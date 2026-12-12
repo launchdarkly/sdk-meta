@@ -28,6 +28,8 @@
   "haskell-server-sdk": "Haskell Server SDK",
   "java-server-sdk": "Java Server SDK",
   "java-server-sdk-ai": "Java Server AI SDK",
+  "js-ai-bedrock-agents": "JavaScript AI SDK for Bedrock Agents",
+  "js-ai-bedrock-messages": "JavaScript AI SDK for Bedrock Messages",
   "js-ai-claude-agents": "JavaScript AI SDK for Claude Agents",
   "js-ai-claude-messages": "JavaScript AI SDK for Claude Messages",
   "js-ai-langchain-agents": "JavaScript AI SDK for LangChain Agents",
