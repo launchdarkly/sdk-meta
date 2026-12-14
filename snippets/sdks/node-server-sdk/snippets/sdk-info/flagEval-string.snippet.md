@@ -13,7 +13,10 @@ validation:
 // Server-side SDKs take a context on every evaluation, not once at startup.
 // In your app, build it in a helper from the signed-in user on each request.
 // This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
-const context = { kind: 'user', key: 'example-user-key' };
+const context = {
+  kind: 'user',
+  key: 'example-user-key',
+};
 
 client.on('ready', () => {
   client.variation('featureKey', context, 'fallback-value', function(err, flagValue) {
