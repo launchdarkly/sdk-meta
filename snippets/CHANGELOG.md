@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.36.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.35.1...snippets/v0.36.0) (2026-12-14)
+
+
+### Features
+
+* **snippets:** add sdk-info flagEval snippets for Go, .NET server, Ruby, and PHP ([#794](https://github.com/launchdarkly/sdk-meta/issues/794)) ([141b1ea](https://github.com/launchdarkly/sdk-meta/commit/141b1ea0cad30a8b1d6ff62c4befb23abb78825a))
+* **snippets:** context helper comment and one placeholder in server eval snippets ([#793](https://github.com/launchdarkly/sdk-meta/issues/793)) ([94f7c73](https://github.com/launchdarkly/sdk-meta/commit/94f7c735f544142e4ef2b73005d3548880002c6f))
+* **snippets:** one user placeholder and a context comment in client init snippets ([#792](https://github.com/launchdarkly/sdk-meta/issues/792)) ([e659718](https://github.com/launchdarkly/sdk-meta/commit/e6597185bb48b91f8352053fd9da2d85f9d872d6))
+
 ## [0.35.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.35.0...snippets/v0.35.1) (2026-12-10)
 
 
