@@ -111,6 +111,12 @@ func groupRank(g string) int {
 	return 2
 }
 
+// supersededSDKs lists SDK ids that a newer id replaced after a repository move.
+// The matrix shows only the newer SDK, which carries the feature data.
+var supersededSDKs = map[string]bool{
+	"js-client-sdk": true, // replaced by "browser"
+}
+
 func buildMatrixData(
 	features map[string]map[string]FeatureSupport,
 	types map[string]string,
@@ -119,6 +125,9 @@ func buildMatrixData(
 ) (MatrixData, error) {
 	var sdks []MatrixSDK
 	for id, t := range types {
+		if supersededSDKs[id] {
+			continue
+		}
 		name := names[id]
 		if name == "" {
 			name = id
