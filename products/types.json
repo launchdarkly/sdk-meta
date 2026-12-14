@@ -28,6 +28,8 @@
   "haskell-server-sdk": "server-side",
   "java-server-sdk": "server-side",
   "java-server-sdk-ai": "ai",
+  "js-ai-bedrock-agents": "ai-provider",
+  "js-ai-bedrock-messages": "ai-provider",
   "js-ai-claude-agents": "ai-provider",
   "js-ai-claude-messages": "ai-provider",
   "js-ai-langchain-agents": "ai-provider",

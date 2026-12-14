@@ -96,6 +96,14 @@
   "java-server-sdk-ai": [
     "Java"
   ],
+  "js-ai-bedrock-agents": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-bedrock-messages": [
+    "JavaScript",
+    "TypeScript"
+  ],
   "js-ai-claude-agents": [
     "JavaScript",
     "TypeScript"
