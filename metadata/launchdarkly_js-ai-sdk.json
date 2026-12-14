@@ -161,6 +161,30 @@
         "aiAgentGraph": { "introduced": "0.1" },
         "aiTrackMetrics": { "introduced": "0.1" }
       }
+    },
+    "js-ai-bedrock-messages": {
+      "name": "JavaScript AI SDK for Bedrock Messages",
+      "type": "ai-provider",
+      "path": "packages/bedrock-messages",
+      "languages": ["JavaScript", "TypeScript"],
+      "aiSdkNames": ["@launchdarkly/ai-bedrock-messages"],
+      "releases": { "tag-prefix": "@launchdarkly/ai-bedrock-messages-" },
+      "features": {
+        "aiCompletionConfig": { "introduced": "0.1" }
+      }
+    },
+    "js-ai-bedrock-agents": {
+      "name": "JavaScript AI SDK for Bedrock Agents",
+      "type": "ai-provider",
+      "path": "packages/bedrock-agents",
+      "languages": ["JavaScript", "TypeScript"],
+      "aiSdkNames": ["@launchdarkly/ai-bedrock-agents"],
+      "releases": { "tag-prefix": "@launchdarkly/ai-bedrock-agents-" },
+      "features": {
+        "aiAgentConfig": { "introduced": "0.1" },
+        "aiAgentGraph": { "introduced": "0.1" },
+        "aiTrackMetrics": { "introduced": "0.1" }
+      }
     }
   }
 }

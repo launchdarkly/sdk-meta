@@ -75,6 +75,26 @@
       "name": "launchdarkly-java-server-sdk-ai"
     }
   ],
+  "js-ai-bedrock-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-bedrock-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-bedrock-agents"
+    }
+  ],
+  "js-ai-bedrock-messages": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-bedrock-messages"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-bedrock-messages"
+    }
+  ],
   "js-ai-claude-agents": [
     {
       "language": "javascript",
