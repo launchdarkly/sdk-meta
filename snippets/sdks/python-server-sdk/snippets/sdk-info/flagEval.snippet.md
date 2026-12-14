@@ -12,8 +12,10 @@ validation:
 ```python
 from ldclient import Context
 
-# Create context using Context builder and use your own values here
-context = Context.builder("context-key-123abc").name("Sandy").build()
+# Server-side SDKs take a context on every evaluation, not once at startup.
+# In your app, build it in a helper from the signed-in user on each request.
+# This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
+context = Context.create("example-user-key")
 flag_value = client.variation("featureKey", context, False)
 
 if flag_value:
