@@ -19,7 +19,9 @@ launchDarklyNode = m.top.findNode("launchDarkly")
 ' create a configuration with your mobile key
 config = LaunchDarklyConfig("YOUR_MOBILE_KEY", launchDarklyNode)
 
-' create a context
+' A context is who you're evaluating flags for. 'user' is built in, nothing to set up.
+' It's set once here. When someone signs in, call identify() with their ID.
+' This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
 context = LaunchDarklyCreateContext({"key": "example-user-key", "kind": "user"})
 
 ' initialize the client

@@ -21,8 +21,10 @@ val ldConfig = LDConfig.Builder(AutoEnvAttributes.Enabled)
     .mobileKey("YOUR_MOBILE_KEY")
     .build()
 
-// A "context" is a data object representing users, devices, organizations, and other entities.
-val context = LDContext.create("EXAMPLE_CONTEXT_KEY")
+// A context is who you're evaluating flags for. 'user' is the default kind, nothing to set up.
+// It's set once here. When someone signs in, call identify() with their ID.
+// This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
+val context = LDContext.create("example-user-key")
 
 // If you don't want to block execution while the SDK tries to get
 // latest flags, move this code into an async IO task and await on its completion.

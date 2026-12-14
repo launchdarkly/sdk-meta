@@ -15,9 +15,10 @@ validation:
 using LaunchDarkly.Sdk;
 using LaunchDarkly.Sdk.Client;
 
-// A "context" is a data object representing users, devices, organizations, and
-// other entities. You'll need this to initialize the client.
-Context context = Context.New("EXAMPLE_CONTEXT_KEY");
+// A context is who you're evaluating flags for. 'user' is the default kind, nothing to set up.
+// It's set once here. When someone signs in, call identify() with their ID.
+// This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
+Context context = Context.New("example-user-key");
 
 // This is your mobile key.
 var timeSpan = TimeSpan.FromSeconds(5);

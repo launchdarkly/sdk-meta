@@ -38,6 +38,9 @@ int main() {
         return 1;
     }
 
+    // A context is who you're evaluating flags for. 'user' is built in, nothing to set up.
+    // It's set once here. When someone signs in, call IdentifyAsync() with their ID.
+    // This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
     auto context =
         ContextBuilder().Kind("user", "example-user-key").Build();
     auto client = Client(std::move(*config), std::move(context));
