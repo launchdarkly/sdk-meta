@@ -23,8 +23,9 @@
     }
   },
   "patternProperties" : {
-    "^[a-z-]+$" : {
+    "^[a-zA-Z0-9]+$" : {
       "$ref" : "#/$defs/SDKFeature"
     }
-  }
+  },
+  "additionalProperties": false
 }
