@@ -18,11 +18,12 @@ function App() {
   return <div>Let your feature flags fly!</div>
 }
 
-// A "context" is a data object representing users, devices, organizations, and other entities.
+// A context is who you're evaluating flags for. 'user' is built in, nothing to set up.
+// It's set once here. When someone signs in, call identify() with their ID.
+// This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
 const context: LDContext = {
   kind: 'user',
-  key: 'EXAMPLE_CONTEXT_KEY',
-  email: 'biz@face.dev',
+  key: 'example-user-key',
 };
 
 // Reads your client-side ID from the LAUNCHDARKLY_CLIENT_SIDE_ID

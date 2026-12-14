@@ -14,10 +14,12 @@ validation:
 ```javascript
 import { createClient } from '@launchdarkly/node-client-sdk';
 
-// A "context" is a data object representing users, devices, organizations, and other entities.
+// A context is who you're evaluating flags for. 'user' is built in, nothing to set up.
+// It's set once here. When someone signs in, call identify() with their ID.
+// This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
 const context = {
   kind: 'user',
-  key: 'EXAMPLE_CONTEXT_KEY',
+  key: 'example-user-key',
 };
 
 // This is your client-side ID.
