@@ -18,6 +18,8 @@ const context = {
   key: 'example-user-key',
 };
 
+// Resolves right away once the client is ready, so it's safe to call on every request.
+await client.waitForInitialization({ timeout: 10 });
 const showFeature = await client.variation('featureKey', context, false);
 
 if (showFeature) {
