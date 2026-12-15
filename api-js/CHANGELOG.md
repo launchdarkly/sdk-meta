@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.17...api-js/v0.7.0) (2026-12-15)
+
+
+### Features
+
+* Add SDK feature matrix page ([#790](https://github.com/launchdarkly/sdk-meta/issues/790)) ([da61fcf](https://github.com/launchdarkly/sdk-meta/commit/da61fcff728f32309a4ed5e17d5eeb273779b0c7))
+
 ## [0.6.17](https://github.com/launchdarkly/sdk-meta/compare/api-js/v0.6.16...api-js/v0.6.17) (2026-12-14)
 
 
