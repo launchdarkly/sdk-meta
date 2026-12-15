@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.36.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.36.0...snippets/v0.36.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **snippets:** line up flag eval snippets with their init snippets ([#798](https://github.com/launchdarkly/sdk-meta/issues/798)) ([15c04e2](https://github.com/launchdarkly/sdk-meta/commit/15c04e2858f0f1c1b548eb401f1c6fe6f27dc72d))
+
 ## [0.36.0](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.35.1...snippets/v0.36.0) (2026-12-14)
 
 
