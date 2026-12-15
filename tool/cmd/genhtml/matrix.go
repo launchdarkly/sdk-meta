@@ -38,7 +38,7 @@ type MatrixCell struct {
 	Removed    *string `json:"removed"`
 }
 
-// MatrixData is the payload embedded in matrix.html.
+// MatrixData is the payload embedded in the matrix page.
 type MatrixData struct {
 	Tabs     []MatrixTab                      `json:"tabs"`
 	SDKs     []MatrixSDK                      `json:"sdks"`
