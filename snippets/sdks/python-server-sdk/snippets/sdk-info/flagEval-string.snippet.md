@@ -10,13 +10,14 @@ validation:
 ---
 
 ```python
+import ldclient
 from ldclient import Context
 
 # Server-side SDKs take a context on every evaluation, not once at startup.
 # In your app, build it in a helper from the signed-in user on each request.
 # This runs as-is. Before you roll out, replace the key with your signed-in user's ID.
 context = Context.create("example-user-key")
-flag_value = client.variation("featureKey", context, "fallback-value")
+flag_value = ldclient.get().variation("featureKey", context, "fallback-value")
 
 if flag_value == "example-variation-value":
     pass  # TODO: Put your feature here

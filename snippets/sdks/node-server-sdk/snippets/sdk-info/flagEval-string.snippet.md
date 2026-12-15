@@ -18,17 +18,15 @@ const context = {
   key: 'example-user-key',
 };
 
-client.on('ready', () => {
-  client.variation('featureKey', context, 'fallback-value', function(err, flagValue) {
-    if (flagValue === 'example-variation-value') {
+const flagValue = await client.variation('featureKey', context, 'fallback-value');
 
-      // TODO: Put your feature here
+if (flagValue === 'example-variation-value') {
 
-    } else {
+  // TODO: Put your feature here
 
-      // TODO: Put your fallback feature here
+} else {
 
-    }
-  });
-});
+  // TODO: Put your fallback feature here
+
+}
 ```

@@ -18,10 +18,8 @@ const context = {
   key: 'example-user-key',
 };
 
-client.on('ready', () => {
-  client.variation('featureKey', context, {}, function(err, flagValue) {
-    // Use the flag value to configure your feature
-    // TODO: Put your feature here
-  });
-});
+const flagValue = await client.variation('featureKey', context, {});
+
+// Use the flag value to configure your feature
+// TODO: Put your feature here
 ```

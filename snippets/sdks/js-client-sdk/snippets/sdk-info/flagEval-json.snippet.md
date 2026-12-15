@@ -12,7 +12,7 @@ validation:
 ```javascript
 const flagKey = 'featureKey';
 
-const flagValue = ldclient.variation(flagKey, {});
+const flagValue = client.variation(flagKey, {});
 
 // Use the flag value to configure your feature
 // TODO: Put your feature here
