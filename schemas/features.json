@@ -9,10 +9,11 @@
       "type": "object",
       "description": "Map of individual features for a particular SDK",
       "patternProperties": {
-          "^[a-z0-9-]+$" : {
+          "^[a-zA-Z0-9]+$" : {
             "$ref" : "#/$defs/SDKFeature"
           }
-      }
+      },
+      "additionalProperties": false
     },
     "SDKFeature" : {
       "type": "object",

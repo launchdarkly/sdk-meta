@@ -27,7 +27,7 @@ sqlite3 -json metadata.sqlite3 "SELECT * from sdk_features;" |
   jq -S 'reduce .[] as $item ({}; .[$item.id] += {($item.feature): {introduced: $item.introduced, deprecated: $item.deprecated, removed: $item.removed}})' > products/features.json
 
 sqlite3 -json metadata.sqlite3 "SELECT * from sdk_feature_info;" |
-  jq -S 'reduce .[] as $item ({}; .[$item.id] += {name: $item.name, description: $item.description})' > products/feature_info.json
+  jq -S 'reduce .[] as $item ({}; .[$item.id] += {name: $item.name, description: $item.description, sdkTypes: ($item.sdk_types | fromjson)})' > products/feature_info.json
 
 sqlite3 -json metadata.sqlite3 "SELECT * from sdk_popularity;" |
   jq -S 'reduce .[] as $item ({}; .[$item.id] = $item.popularity)' > products/popularity.json

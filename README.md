@@ -47,24 +47,19 @@ Some of the tooling lives in a [Go module](./tool) because it's too complex for 
 
 Can be found on Github Pages [here](https://launchdarkly.github.io/sdk-meta/).
 
-This repo includes an interactive web-based tool for comparing LaunchDarkly SDK features. The tool provides two complementary views:
+This repo includes an interactive web page that shows which LaunchDarkly SDKs support which features.
+The page is a single matrix (`index.html`):
+- Tabs group the SDKs by type (server-side, client-side, edge, AI).
+- Rows are features and columns are SDKs. Each cell shows the version that introduced the feature, or a dash for "not implemented" (NI).
+- The search box filters features by name.
+- "Only rows with NI" shows only features that at least one SDK on the tab does not implement.
 
-**By SDK View** (`by-sdk.html`):
-- Select up to 3 SDKs (client-side or server-side)
-- View all features supported by the selected SDKs
-- Compare feature availability and version information side-by-side
-
-**By Feature View** (`by-feature.html`):
-- Select up to 5 features
-- View which SDKs support the selected features
-- Compare version information across all SDKs
-
-**Generating the comparison pages:**
+**Generating the page:**
 ```bash
 make html
 ```
 
-This generates both HTML files in the `_sites_/` directory. The pages are automatically deployed to GitHub Pages when changes are pushed to the main branch.
+This writes `_site/index.html`. The page is deployed to GitHub Pages when changes are pushed to the main branch.
 
 
 ## backfill
