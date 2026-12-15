@@ -18,17 +18,17 @@ const context = {
   key: 'example-user-key',
 };
 
-client.on('ready', () => {
-  client.variation('featureKey', context, 0, function(err, flagValue) {
-    if (flagValue === 1) {
+// Resolves right away once the client is ready, so it's safe to call on every request.
+await client.waitForInitialization({ timeout: 10 });
+const flagValue = await client.variation('featureKey', context, 0);
 
-      // TODO: Put your feature here
+if (flagValue === 1) {
 
-    } else {
+  // TODO: Put your feature here
 
-      // TODO: Put your fallback feature here
+} else {
 
-    }
-  });
-});
+  // TODO: Put your fallback feature here
+
+}
 ```

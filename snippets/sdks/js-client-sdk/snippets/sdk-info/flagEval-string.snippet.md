@@ -12,7 +12,7 @@ validation:
 ```javascript
 const flagKey = 'featureKey';
 
-const flagValue = ldclient.variation(flagKey, 'fallback-value');
+const flagValue = client.variation(flagKey, 'fallback-value');
 
 if (flagValue === 'example-variation-value') {
 
