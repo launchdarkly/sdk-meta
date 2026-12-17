@@ -1702,73 +1702,127 @@
   "go-ai-bedrock-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-bedrock-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-claude-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-claude-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-langchain-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-langchain-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-openai-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-openai-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-ai-server": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-16T16:26:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-11-13T22:52:15Z",
-      "eol": null
+      "eol": "2027-12-16T00:00:00Z"
     }
   ],
   "go-server-sdk": [
@@ -4624,9 +4678,15 @@
   "relay-proxy": [
     {
       "major": 9,
+      "minor": 3,
+      "date": "2026-12-14T14:10:40Z",
+      "eol": null
+    },
+    {
+      "major": 9,
       "minor": 2,
       "date": "2026-12-11T21:23:53Z",
-      "eol": null
+      "eol": "2027-12-14T00:00:00Z"
     },
     {
       "major": 9,
