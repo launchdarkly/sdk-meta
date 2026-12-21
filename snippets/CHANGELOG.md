@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.36.2](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.36.1...snippets/v0.36.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **snippets:** bump Erlang server SDK install pins to 3.13.2 ([#800](https://github.com/launchdarkly/sdk-meta/issues/800)) ([1f056cd](https://github.com/launchdarkly/sdk-meta/commit/1f056cd3a008a56576afc769855e08e316e1de79))
+* **snippets:** update Android observability SDK to 0.72.0 ([#799](https://github.com/launchdarkly/sdk-meta/issues/799)) ([c2bcd61](https://github.com/launchdarkly/sdk-meta/commit/c2bcd6138409e0485bcd1088d71e100754a30b53))
+* **snippets:** update Java OpenFeature provider to 2.1.0 ([#802](https://github.com/launchdarkly/sdk-meta/issues/802)) ([3fdf00a](https://github.com/launchdarkly/sdk-meta/commit/3fdf00a0b08153881448674bb7900fbb34c03cfc))
+
 ## [0.36.1](https://github.com/launchdarkly/sdk-meta/compare/snippets/v0.36.0...snippets/v0.36.1) (2026-12-15)
 
 
