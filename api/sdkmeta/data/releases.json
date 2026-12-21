@@ -1702,9 +1702,15 @@
   "go-ai-bedrock-agents": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1716,9 +1722,15 @@
   "go-ai-bedrock-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1730,9 +1742,15 @@
   "go-ai-claude-agents": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1744,9 +1762,15 @@
   "go-ai-claude-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1758,9 +1782,15 @@
   "go-ai-langchain-agents": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1772,9 +1802,15 @@
   "go-ai-langchain-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1786,9 +1822,15 @@
   "go-ai-openai-agents": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1800,9 +1842,15 @@
   "go-ai-openai-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -1814,9 +1862,15 @@
   "go-ai-server": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T21:27:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-12-16T16:26:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -2566,17 +2620,29 @@
   "js-ai-claude-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:35Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:31Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "js-ai-claude-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:36Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T21:02:04Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -2588,17 +2654,29 @@
   "js-ai-langchain-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:41Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:36Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "js-ai-langchain-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T21:02:09Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -2610,17 +2688,29 @@
   "js-ai-litellm-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:49Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "js-ai-litellm-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:51Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T21:02:16Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -2632,25 +2722,43 @@
   "js-ai-node": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:29Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:28Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "js-ai-openai-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:38Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:34Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "js-ai-openai-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:40Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T21:02:06Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -2662,9 +2770,15 @@
   "js-ai-server": [
     {
       "major": 1,
+      "minor": 3,
+      "date": "2026-12-17T20:35:27Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 2,
       "date": "2026-12-03T18:32:23Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -2690,17 +2804,29 @@
   "js-ai-vercel-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:45Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:39Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "js-ai-vercel-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:46Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T21:02:12Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3010,9 +3136,15 @@
   "node-client-sdk": [
     {
       "major": 4,
+      "minor": 5,
+      "date": "2026-12-17T19:22:50Z",
+      "eol": null
+    },
+    {
+      "major": 4,
       "minor": 4,
       "date": "2026-10-27T20:41:33Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 4,
@@ -3126,9 +3258,15 @@
   "node-server": [
     {
       "major": 9,
+      "minor": 18,
+      "date": "2026-12-17T19:22:53Z",
+      "eol": null
+    },
+    {
+      "major": 9,
       "minor": 17,
       "date": "2026-11-19T21:40:19Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 9,
@@ -3688,9 +3826,15 @@
   "python-ai": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:43Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T20:31:00Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3702,17 +3846,29 @@
   "python-ai-claude-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:45Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:36Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-claude-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:46Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T20:31:03Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3724,17 +3880,29 @@
   "python-ai-langchain-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:57Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:46Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-langchain-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:59Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T20:31:19Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3746,17 +3914,29 @@
   "python-ai-litellm-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:51Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:41Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-litellm-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:56Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T20:31:15Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3768,17 +3948,29 @@
   "python-ai-openai-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:48Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:39Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-openai-messages": [
     {
       "major": 1,
+      "minor": 2,
+      "date": "2026-12-17T20:35:52Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 1,
       "date": "2026-11-12T20:31:12Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3790,17 +3982,29 @@
   "python-ai-opencode-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:36:00Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:48Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-server": [
     {
       "major": 1,
+      "minor": 3,
+      "date": "2026-12-17T20:35:42Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 2,
       "date": "2026-12-01T07:25:50Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     },
     {
       "major": 1,
@@ -3818,33 +4022,57 @@
   "python-ai-typesafe": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:36:01Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:50Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-vercel-agents": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:49Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:40Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-ai-vercel-messages": [
     {
       "major": 1,
+      "minor": 1,
+      "date": "2026-12-17T20:35:54Z",
+      "eol": null
+    },
+    {
+      "major": 1,
       "minor": 0,
       "date": "2026-10-30T21:39:43Z",
-      "eol": null
+      "eol": "2027-12-17T00:00:00Z"
     }
   ],
   "python-server-sdk": [
     {
       "major": 9,
+      "minor": 22,
+      "date": "2026-12-18T18:15:00Z",
+      "eol": null
+    },
+    {
+      "major": 9,
       "minor": 21,
       "date": "2026-11-12T21:45:16Z",
-      "eol": null
+      "eol": "2027-12-18T00:00:00Z"
     },
     {
       "major": 9,
