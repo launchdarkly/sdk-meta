@@ -66,6 +66,9 @@
   "go-ai-claude-messages": [
     "Go"
   ],
+  "go-ai-google-adk-agents": [
+    "Go"
+  ],
   "go-ai-langchain-agents": [
     "Go"
   ],
@@ -109,6 +112,10 @@
     "TypeScript"
   ],
   "js-ai-claude-messages": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "js-ai-google-adk-agents": [
     "JavaScript",
     "TypeScript"
   ],
@@ -181,6 +188,9 @@
     "Python"
   ],
   "python-ai-claude-messages": [
+    "Python"
+  ],
+  "python-ai-google-adk-agents": [
     "Python"
   ],
   "python-ai-langchain-agents": [

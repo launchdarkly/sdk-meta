@@ -56,6 +56,9 @@
   "go-ai-claude-messages": {
     "github": "launchdarkly/go-ai-sdk"
   },
+  "go-ai-google-adk-agents": {
+    "github": "launchdarkly/go-ai-sdk"
+  },
   "go-ai-langchain-agents": {
     "github": "launchdarkly/go-ai-sdk"
   },
@@ -96,6 +99,9 @@
     "github": "launchdarkly/js-ai-sdk"
   },
   "js-ai-claude-messages": {
+    "github": "launchdarkly/js-ai-sdk"
+  },
+  "js-ai-google-adk-agents": {
     "github": "launchdarkly/js-ai-sdk"
   },
   "js-ai-langchain-agents": {
@@ -153,6 +159,9 @@
     "github": "launchdarkly/python-ai-sdk"
   },
   "python-ai-claude-messages": {
+    "github": "launchdarkly/python-ai-sdk"
+  },
+  "python-ai-google-adk-agents": {
     "github": "launchdarkly/python-ai-sdk"
   },
   "python-ai-langchain-agents": {

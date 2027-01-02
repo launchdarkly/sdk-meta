@@ -29,6 +29,12 @@
       "name": "github.com/launchdarkly/go-ai-sdk/claudemessages"
     }
   ],
+  "go-ai-google-adk-agents": [
+    {
+      "language": "go",
+      "name": "github.com/launchdarkly/go-ai-sdk/googleadkagents"
+    }
+  ],
   "go-ai-langchain-agents": [
     {
       "language": "go",
@@ -113,6 +119,16 @@
     {
       "language": "typescript",
       "name": "@launchdarkly/ai-claude-messages"
+    }
+  ],
+  "js-ai-google-adk-agents": [
+    {
+      "language": "javascript",
+      "name": "@launchdarkly/ai-google-adk-agents"
+    },
+    {
+      "language": "typescript",
+      "name": "@launchdarkly/ai-google-adk-agents"
     }
   ],
   "js-ai-langchain-agents": [
@@ -241,6 +257,12 @@
     {
       "language": "python",
       "name": "launchdarkly-ai-claude-messages"
+    }
+  ],
+  "python-ai-google-adk-agents": [
+    {
+      "language": "python",
+      "name": "launchdarkly-ai-google-adk-agents"
     }
   ],
   "python-ai-langchain-agents": [

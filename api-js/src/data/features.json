@@ -917,6 +917,23 @@
       "removed": null
     }
   },
+  "go-ai-google-adk-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
   "go-ai-langchain-agents": {
     "aiAgentConfig": {
       "deprecated": null,
@@ -1470,6 +1487,23 @@
   },
   "js-ai-claude-messages": {
     "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "js-ai-google-adk-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
       "deprecated": null,
       "introduced": "0.1",
       "removed": null
@@ -2086,6 +2120,23 @@
   },
   "python-ai-claude-messages": {
     "aiCompletionConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    }
+  },
+  "python-ai-google-adk-agents": {
+    "aiAgentConfig": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiAgentGraph": {
+      "deprecated": null,
+      "introduced": "0.1",
+      "removed": null
+    },
+    "aiTrackMetrics": {
       "deprecated": null,
       "introduced": "0.1",
       "removed": null
