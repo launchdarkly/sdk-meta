@@ -120,6 +120,31 @@
         }
       }
     },
+    "go-ai-google-adk-agents": {
+      "name": "Go AI SDK for Google ADK Agents",
+      "type": "ai-provider",
+      "path": "googleadkagents",
+      "languages": [
+        "Go"
+      ],
+      "aiSdkNames": [
+        "github.com/launchdarkly/go-ai-sdk/googleadkagents"
+      ],
+      "releases": {
+        "tag-prefix": "googleadkagents/v"
+      },
+      "features": {
+        "aiAgentConfig": {
+          "introduced": "0.1"
+        },
+        "aiAgentGraph": {
+          "introduced": "0.1"
+        },
+        "aiTrackMetrics": {
+          "introduced": "0.1"
+        }
+      }
+    },
     "go-ai-langchain-agents": {
       "name": "Go AI SDK for LangChain Agents",
       "type": "ai-provider",
